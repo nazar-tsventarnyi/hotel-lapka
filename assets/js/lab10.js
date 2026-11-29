@@ -1,10 +1,38 @@
 const initLab10 = () => {
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  const LIBS = {
+    swiperCss: "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css",
+    swiperJs: "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js",
+    fancyboxCss: "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css",
+    fancyboxJs: "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js",
+  };
+
+  const loadCss = (href) =>
+    new Promise((resolve) => {
+      const link = document.createElement("link");
+      link.rel = "stylesheet";
+      link.href = href;
+      link.onload = resolve;
+      link.onerror = resolve;
+      document.head.insertBefore(link, document.querySelector('link[rel="stylesheet"]'));
+    });
+
+  const loadScript = (src) =>
+    new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = src;
+      script.onload = resolve;
+      script.onerror = reject;
+      document.head.append(script);
+    });
+
   const gallery = document.querySelector(".gallery-swiper");
   let swiper = null;
   let userPaused = reduceMotion;
-  if (gallery && typeof Swiper !== "undefined") {
+
+  const initSwiper = () => {
+    if (!gallery || typeof Swiper === "undefined") return;
     swiper = new Swiper(gallery, {
       rewind: true,
       speed: reduceMotion ? 0 : 600,
@@ -48,9 +76,10 @@ const initLab10 = () => {
         setToggle(userPaused);
       });
     }
-  }
+  };
 
-  if (typeof Fancybox !== "undefined") {
+  const initFancybox = () => {
+    if (typeof Fancybox === "undefined") return;
     Fancybox.bind('[data-fancybox="lapka-gallery"]', {
       Carousel: { transition: reduceMotion ? false : "fade" },
       Images: { zoom: true, Panzoom: { maxScale: 3 } },
@@ -84,11 +113,54 @@ const initLab10 = () => {
         TOGGLE_THUMBS: "Мініатюри",
       },
     });
+  };
+
+  let galleryReady = null;
+  const loadGallery = () => {
+    galleryReady ??= Promise.all([
+      loadCss(LIBS.swiperCss),
+      loadCss(LIBS.fancyboxCss),
+      loadScript(LIBS.swiperJs),
+      loadScript(LIBS.fancyboxJs),
+    ]).then(() => {
+      initSwiper();
+      initFancybox();
+    });
+    return galleryReady;
+  };
+
+  if (gallery) {
+    const section = gallery.closest("section") || gallery;
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          if (!entries.some((entry) => entry.isIntersecting)) return;
+          observer.disconnect();
+          loadGallery().catch(() => {});
+        },
+        { rootMargin: "800px 0px" },
+      );
+      observer.observe(section);
+    } else {
+      loadGallery().catch(() => {});
+    }
+
+    document.addEventListener("click", (event) => {
+      const link = event.target.closest('[data-fancybox="lapka-gallery"]');
+      if (!link || typeof Fancybox !== "undefined") return;
+      event.preventDefault();
+      loadGallery()
+        .then(() => link.click())
+        .catch(() => {
+          window.location.href = link.href;
+        });
+    });
   }
 
   const typedTarget = document.getElementById("typed-text");
   if (typedTarget && typeof Typed !== "undefined" && !reduceMotion) {
     typedTarget.textContent = "";
+    typedTarget.classList.add("is-typing");
     new Typed(typedTarget, {
       strings: [
         "щоденний догляд.",
@@ -102,6 +174,7 @@ const initLab10 = () => {
       backDelay: 1600,
       loop: true,
       smartBackspace: true,
+      showCursor: false,
     });
   }
 };

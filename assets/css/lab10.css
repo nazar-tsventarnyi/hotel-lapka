@@ -123,11 +123,39 @@
 
 .gallery-swiper {
   --swiper-theme-color: #49664e;
+  position: relative;
+  overflow: hidden;
   padding-bottom: 4px;
 }
 
 .gallery-swiper:not(.swiper-initialized) .swiper-wrapper {
+  display: flex;
+  gap: 16px;
   overflow: hidden;
+}
+
+.gallery-swiper:not(.swiper-initialized) .swiper-slide {
+  flex: 0 0 100%;
+}
+
+@media (min-width: 640px) {
+  .gallery-swiper:not(.swiper-initialized) .swiper-wrapper {
+    gap: 20px;
+  }
+
+  .gallery-swiper:not(.swiper-initialized) .swiper-slide {
+    flex-basis: calc((100% - 20px) / 2);
+  }
+}
+
+@media (min-width: 1024px) {
+  .gallery-swiper:not(.swiper-initialized) .swiper-wrapper {
+    gap: 24px;
+  }
+
+  .gallery-swiper:not(.swiper-initialized) .swiper-slide {
+    flex-basis: calc((100% - 48px) / 3);
+  }
 }
 
 .gallery-swiper .swiper-slide {
@@ -138,17 +166,41 @@
   outline-offset: -4px;
 }
 
+.gallery-pagination {
+  --swiper-pagination-bullet-horizontal-gap: 2px;
+}
+
 .gallery-pagination .swiper-pagination-bullet {
+  position: relative;
+  width: 24px;
+  height: 24px;
+  margin: 0 2px;
+  border-radius: 999px;
+  background: transparent;
+  opacity: 1;
+  transition: width 0.25s ease;
+}
+
+.gallery-pagination .swiper-pagination-bullet::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
   width: 10px;
   height: 10px;
-  margin: 0 3px;
   border-radius: 999px;
   background: #85786c;
   opacity: 0.45;
+  transform: translate(-50%, -50%);
   transition: width 0.25s ease, opacity 0.25s ease, background-color 0.25s ease;
 }
 
 .gallery-pagination .swiper-pagination-bullet-active {
+  width: 34px;
+  background: transparent;
+}
+
+.gallery-pagination .swiper-pagination-bullet-active::before {
   width: 26px;
   background: #49664e;
   opacity: 1;
@@ -156,20 +208,28 @@
 
 .gallery-pagination .swiper-pagination-bullet:focus-visible {
   outline: 2px solid #49664e;
-  outline-offset: 3px;
+  outline-offset: 1px;
 }
 
-.typed-cursor {
-  color: #49664e;
-  font-weight: 400;
+.typed-text.is-typing {
+  border-right: 2px solid #49664e;
+  padding-right: 1px;
+  animation: typed-caret 1s step-end infinite;
 }
 
-.fancybox__container {
+@keyframes typed-caret {
+  50% {
+    border-right-color: transparent;
+  }
+}
+
+.fancybox__container.fancybox__container {
   --fancybox-accent-color: #49664e;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .gallery-pagination .swiper-pagination-bullet {
+  .gallery-pagination .swiper-pagination-bullet,
+  .gallery-pagination .swiper-pagination-bullet::before {
     transition: none;
   }
 }
