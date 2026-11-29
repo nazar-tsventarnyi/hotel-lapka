@@ -1,0 +1,61 @@
+name: CI/CD Production Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: production-deploy
+  cancel-in-progress: false
+
+env:
+  VERCEL_ORG_ID: team_oDnk8zWrjRootwMSudqrc7VG
+  VERCEL_PROJECT_ID: prj_fhTHL0v4LgoGUmjQTTCFeTFEt1pb
+
+jobs:
+  check:
+    name: Перевірка коду
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check CSS bundle is up to date
+        run: node scripts/build-css.mjs --check
+
+      - name: Check HTML, links and JavaScript syntax
+        run: node scripts/check-site.mjs
+
+  deploy:
+    name: Деплой на Vercel
+    needs: check
+    runs-on: ubuntu-latest
+    environment:
+      name: production
+      url: https://hotel-lapka-rust.vercel.app
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install Vercel CLI
+        run: npm install --global vercel@latest
+
+      - name: Pull Vercel Environment Information
+        run: vercel pull --yes --environment=production --token=${{ secrets.VERCEL_TOKEN }}
+
+      - name: Deploy Project Artifacts to Vercel
+        run: vercel deploy --prod --yes --token=${{ secrets.VERCEL_TOKEN }}
