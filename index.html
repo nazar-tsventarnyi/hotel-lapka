@@ -11,7 +11,8 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
     <link rel="stylesheet" href="assets/css/lab9.css">
-    <link rel="stylesheet" href="assets/css/lab10.css"><meta name="theme-color" content="#49664E"></head>
+    <link rel="stylesheet" href="assets/css/lab10.css">
+    <link rel="stylesheet" href="assets/css/lab11.css"><meta name="theme-color" content="#49664E"></head>
   <body class="flex min-h-dvh flex-col bg-paper font-sans text-ink">
     <a href="#main-content" class="sr-only z-50 rounded-card bg-white px-4 py-2 text-brand focus-visible:not-sr-only focus-visible:fixed focus-visible:top-2 focus-visible:left-2">Перейти до вмісту</a>
     <header class="sticky top-0 z-30 border-b border-line bg-paper">
@@ -208,7 +209,7 @@
               <svg class="size-4 shrink-0" aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
                 <path d="m5 12 4 4 10-10"></path>
               </svg>
-              <span>Звичний корм, улюблена іграшка та знайомі речі.</span>
+              <span>Звичний корм, улюблена іграшка та знайомі речі. <a href="#food-planner" class="font-semibold text-brand underline underline-offset-4 hover:text-brand-hover">Порахувати корм</a></span>
             </div>
             <div class="mt-3 flex items-start gap-2">
               <svg class="size-4 shrink-0" aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
@@ -336,6 +337,86 @@
         </div>
       </section>
 
+      <section id="food-planner" aria-labelledby="food-heading" class="py-10 md:py-14 lg:py-16 scroll-mt-24">
+        <div class="mx-auto w-full max-w-shell px-5 sm:px-8">
+          <div class="mb-6 flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between lg:gap-8">
+            <div>
+              <span class="text-[0.7rem] font-bold tracking-[0.11em] text-brand uppercase">Збираємо речі</span>
+              <h2 id="food-heading" class="text-2xl leading-tight lg:text-3xl">Скільки корму взяти з собою</h2>
+            </div>
+            <p class="max-w-xl leading-relaxed text-muted">
+              Ми годуємо вашим звичним кормом. Вкажіть денну порцію й тривалість перебування — калькулятор порахує вагу та кількість упаковок.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 items-start gap-5 lg:grid-cols-[1.08fr_0.92fr] lg:gap-8" data-food-widget>
+            <form class="min-w-0 space-y-5 rounded-card border border-line bg-white p-5 shadow-card md:p-7" novalidate aria-describedby="food-form-note">
+              <p id="food-form-note" class="text-xs leading-relaxed text-muted">Порцію беріть з упаковки корму або з рекомендацій вашого ветеринара.</p>
+              <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                <div class="min-w-0 text-sm font-semibold">
+                  <label for="food-days">Кількість діб</label>
+                  <input id="food-days" name="days" data-field="days" type="number" inputmode="numeric" min="1" max="60" step="1" value="3" required aria-describedby="food-days-help food-days-error" aria-invalid="false" class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink transition-colors hover:border-ink motion-reduce:transition-none">
+                  <p id="food-days-help" class="mt-1 text-xs leading-relaxed font-normal text-muted">Ціле число від 1 до 60.</p>
+                  <p id="food-days-error" data-error="days" class="mt-1 text-sm font-semibold text-danger" hidden></p>
+                </div>
+                <div class="min-w-0 text-sm font-semibold">
+                  <label for="food-portion">Порція на добу, г</label>
+                  <input id="food-portion" name="portion" data-field="portion" type="number" inputmode="decimal" min="10" max="2000" step="any" value="150" required aria-describedby="food-portion-help food-portion-error" aria-invalid="false" class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink transition-colors hover:border-ink motion-reduce:transition-none">
+                  <p id="food-portion-help" class="mt-1 text-xs leading-relaxed font-normal text-muted">Сумарно за всі годування: від 10 до 2000&nbsp;г.</p>
+                  <p id="food-portion-error" data-error="portion" class="mt-1 text-sm font-semibold text-danger" hidden></p>
+                </div>
+              </div>
+              <div class="min-w-0 text-sm font-semibold">
+                <div class="flex items-center justify-between gap-3">
+                  <label for="food-pets">Скільки улюбленців їдять цей корм</label>
+                  <output id="food-pets-value" for="food-pets" class="min-w-8 rounded-full bg-moss px-2.5 py-0.5 text-center text-brand">1</output>
+                </div>
+                <input id="food-pets" name="pets" data-field="pets" type="range" min="1" max="3" step="1" value="1" class="mt-3 block w-full accent-brand">
+                <div class="mt-1 flex justify-between text-xs font-normal text-muted" aria-hidden="true"><span>1</span><span>2</span><span>3</span></div>
+              </div>
+              <div class="min-w-0 text-sm font-semibold">
+                <label for="food-pack">Розмір упаковки</label>
+                <select id="food-pack" name="pack" data-field="pack" aria-describedby="food-pack-error" aria-invalid="false" class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink transition-colors hover:border-ink motion-reduce:transition-none">
+                  <option value="85">Пауч або консерва · 85 г</option>
+                  <option value="400" selected>Пачка · 400 г</option>
+                  <option value="1500">Пакет · 1,5 кг</option>
+                  <option value="2000">Пакет · 2 кг</option>
+                  <option value="10000">Мішок · 10 кг</option>
+                </select>
+                <p id="food-pack-error" data-error="pack" class="mt-1 text-sm font-semibold text-danger" hidden></p>
+              </div>
+              <label class="flex min-h-11 cursor-pointer items-start gap-3 rounded-field border border-line px-3 py-2.5 text-sm has-checked:border-brand has-checked:bg-moss">
+                <input id="food-reserve" name="reserve" data-field="reserve" type="checkbox" class="mt-0.5 size-4 shrink-0 accent-brand">
+                <span><span class="font-semibold">Запас на 1 добу</span><span class="block text-muted">Якщо перебування продовжиться або забір перенесеться.</span></span>
+              </label>
+            </form>
+            <aside class="min-w-0 rounded-card bg-ink p-5 text-paper shadow-card md:p-7" aria-labelledby="food-result-title">
+              <h3 id="food-result-title" class="text-xl leading-tight">Покладіть у сумку</h3>
+              <div aria-live="polite" aria-atomic="true">
+                <p id="food-warning" data-out="warning" class="mt-4 rounded-field bg-danger/25 px-3 py-2 text-sm text-paper" hidden>Виправте поля з помилками, щоб побачити розрахунок.</p>
+                <div id="food-result" data-out="result">
+                  <p id="food-packs" data-out="packs" class="mt-4 text-4xl leading-tight font-bold break-words sm:text-5xl">2 пачки</p>
+                  <p id="food-packs-note" data-out="packsNote" class="mt-1 text-sm text-sand">по 400 г</p>
+                  <dl class="mt-5 space-y-2 border-t border-sand/35 pt-4 text-sm">
+                    <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                      <dt>Корму на все перебування</dt>
+                      <dd id="food-total" data-out="total" class="font-semibold">450 г</dd>
+                    </div>
+                    <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                      <dt>Розрахунок</dt>
+                      <dd id="food-formula" data-out="formula" class="font-semibold">150 г × 1 улюбленець × 3 доби</dd>
+                    </div>
+                    <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                      <dt>Залишиться в упаковках</dt>
+                      <dd id="food-left" data-out="left" class="font-semibold">350 г</dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+              <p class="mt-5 text-xs leading-relaxed text-sand">Підпишіть упаковки іменем улюбленця, а порції на кожне годування опишіть у заявці.</p>
+            </aside>
+          </div>
+        </div>
+      </section>
       <section class="py-10 md:py-14 lg:py-16" aria-labelledby="steps-heading">
         <div class="mx-auto w-full max-w-shell px-5 sm:px-8">
           <div class="mb-6 flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between lg:gap-8">
@@ -834,6 +915,9 @@
               <li>
                 <a href="#calculator" class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Калькулятор вартості</a>
               </li>
+              <li>
+                <a href="#food-planner" class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Калькулятор корму</a>
+              </li>
             </ul>
           </div>
           <div>
@@ -860,5 +944,6 @@
     <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js" defer></script>
     <script src="assets/js/lab10.js" defer></script>
+    <script src="assets/js/widget.js" defer></script>
   </body>
 </html>
