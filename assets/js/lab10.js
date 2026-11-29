@@ -1,4 +1,4 @@
-document.addEventListener("DOMContentLoaded", () => {
+const initLab10 = () => {
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   const gallery = document.querySelector(".gallery-swiper");
@@ -104,4 +104,10 @@ document.addEventListener("DOMContentLoaded", () => {
       smartBackspace: true,
     });
   }
-});
+};
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initLab10);
+} else {
+  initLab10();
+}
