@@ -5,20 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Готель «Лапка» для котів і собак: умови проживання, прозорі тарифи, калькулятор вартості та заявка на перебування у Львові.">
     <title>Готель Лапка — турбота про котів і собак у Львові</title>
+    <link rel="canonical" href="https://hotel-lapka-rust.vercel.app/">
     <link rel="icon" href="assets/icons/brand.webp" type="image/webp">
-    <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/lab7.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
-    <link rel="stylesheet" href="assets/css/lab9.css">
-    <link rel="stylesheet" href="assets/css/lab10.css">
-    <link rel="stylesheet" href="assets/css/lab11.css"><meta name="theme-color" content="#49664E"></head>
+    <meta name="theme-color" content="#49664E">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:site_name" content="Готель Лапка">
+    <meta property="og:title" content="Готель Лапка — турбота про котів і собак у Львові">
+    <meta property="og:description" content="Умови проживання, прозорі тарифи, калькулятор вартості та заявка на перебування кота або собаки.">
+    <meta property="og:url" content="https://hotel-lapka-rust.vercel.app/">
+    <meta property="og:image" content="https://hotel-lapka-rust.vercel.app/assets/images/lapka-interior-1280.webp">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="720">
+    <meta property="og:image:alt" content="Кіт і собака відпочивають у лежанках у світлій кімнаті">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="assets/css/site.css">
+  </head>
   <body class="flex min-h-dvh flex-col bg-paper font-sans text-ink">
     <a href="#main-content" class="sr-only z-50 rounded-card bg-white px-4 py-2 text-brand focus-visible:not-sr-only focus-visible:fixed focus-visible:top-2 focus-visible:left-2">Перейти до вмісту</a>
     <header class="sticky top-0 z-30 border-b border-line bg-paper">
       <div class="mx-auto flex min-h-19 w-full max-w-shell items-center justify-between gap-5 px-5 sm:px-8 lg:min-h-23">
         <a href="#main-content" class="flex shrink-0 items-center gap-2.5 rounded-sm">
-          <img src="assets/icons/brand.webp" alt="" width="192" height="146" class="h-10 w-12 object-contain lg:h-12 lg:w-14">
+          <img src="assets/icons/brand-112.webp" alt="" width="112" height="85" class="h-10 w-12 object-contain lg:h-12 lg:w-14">
           <span class="text-base leading-tight font-bold sm:text-lg">
             Готель Лапка
             <small class="mt-1 block text-xs font-normal text-muted">Турбота, коли ви далеко</small>
@@ -71,7 +79,11 @@
           </div>
         </div>
         <div class="relative lg:absolute lg:inset-0">
-          <img src="assets/images/lapka-interior.webp" alt="Кіт і собака відпочивають у лежанках у світлій кімнаті" width="1672" height="941" fetchpriority="high" class="h-64 w-full object-cover object-center sm:h-80 lg:h-full">
+          <picture>
+            <source type="image/avif" srcset="assets/images/lapka-interior-640.avif 640w, assets/images/lapka-interior-960.avif 960w, assets/images/lapka-interior-1280.avif 1280w, assets/images/lapka-interior-1672.avif 1672w" sizes="100vw">
+            <source type="image/webp" srcset="assets/images/lapka-interior-640.webp 640w, assets/images/lapka-interior-960.webp 960w, assets/images/lapka-interior-1280.webp 1280w, assets/images/lapka-interior.webp 1672w" sizes="100vw">
+            <img src="assets/images/lapka-interior-960.webp" alt="Кіт і собака відпочивають у лежанках у світлій кімнаті" width="1672" height="941" fetchpriority="high" class="h-64 w-full object-cover object-center sm:h-80 lg:h-full">
+          </picture>
           <span class="hero-wash pointer-events-none absolute inset-0 hidden lg:block" aria-hidden="true"></span>
         </div>
       </section>
@@ -185,7 +197,11 @@
   </div></section><section class="pt-4 pb-10 md:pb-14 lg:pb-16 scroll-mt-24" id="conditions" aria-labelledby="conditions-heading">
         <div class="mx-auto grid w-full max-w-shell grid-cols-1 gap-6 px-5 sm:px-8 lg:grid-cols-2">
           <figure class="self-center overflow-hidden rounded-card border border-line bg-white">
-            <img src="assets/images/lapka-interior.webp" width="1672" height="941" alt="Ілюстрація концепції затишного простору для кота та собаки" loading="lazy">
+            <picture>
+              <source type="image/avif" srcset="assets/images/lapka-interior-640.avif 640w, assets/images/lapka-interior-960.avif 960w, assets/images/lapka-interior-1280.avif 1280w, assets/images/lapka-interior-1672.avif 1672w" sizes="(min-width: 1024px) 560px, 100vw">
+              <source type="image/webp" srcset="assets/images/lapka-interior-640.webp 640w, assets/images/lapka-interior-960.webp 960w, assets/images/lapka-interior-1280.webp 1280w, assets/images/lapka-interior.webp 1672w" sizes="(min-width: 1024px) 560px, 100vw">
+              <img src="assets/images/lapka-interior-960.webp" width="1672" height="941" alt="Ілюстрація концепції затишного простору для кота та собаки" loading="lazy">
+            </picture>
             <figcaption class="border-t border-line px-4 py-2 text-xs text-muted">
               Ілюстрація концепції
             </figcaption>
@@ -492,7 +508,11 @@
               <div class="swiper-slide">
                 <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card">
                   <a href="assets/images/lapka-interior.webp" data-fancybox="lapka-gallery" data-caption="Світла кімната відпочинку. Окремі лежанки для котів і собак у спокійному просторі." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Світла кімната відпочинку»">
-                    <img src="assets/images/lapka-interior.webp" alt="Кіт і собака відпочивають у лежанках у світлій кімнаті" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
+                    <picture>
+                      <source type="image/avif" srcset="assets/images/lapka-interior-640.avif 640w, assets/images/lapka-interior-960.avif 960w, assets/images/lapka-interior-1280.avif 1280w, assets/images/lapka-interior-1672.avif 1672w" sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw">
+                      <source type="image/webp" srcset="assets/images/lapka-interior-640.webp 640w, assets/images/lapka-interior-960.webp 960w, assets/images/lapka-interior-1280.webp 1280w, assets/images/lapka-interior.webp 1672w" sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw">
+                      <img src="assets/images/lapka-interior-640.webp" alt="Кіт і собака відпочивають у лежанках у світлій кімнаті" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
+                    </picture>
                     <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card" aria-hidden="true">
                       <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
                     </span>
@@ -872,7 +892,7 @@
         <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
           <div>
             <a href="#main-content" class="inline-flex min-h-11 items-center gap-2.5 rounded-sm text-lg font-bold">
-              <img src="assets/icons/brand.webp" alt="" loading="lazy" width="192" height="146" class="h-10 w-12 rounded-md bg-paper object-contain">
+              <img src="assets/icons/brand-112.webp" alt="" loading="lazy" width="112" height="85" class="h-10 w-12 rounded-md bg-paper object-contain">
               Готель Лапка
             </a>
             <p class="mt-4 max-w-xs text-sm leading-relaxed text-sand">
@@ -940,8 +960,6 @@
     <script src="assets/js/app.js" defer></script>
   <script src="assets/js/lab7.js" defer></script>
     <script src="assets/js/validation.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js" defer></script>
     <script src="assets/js/lab10.js" defer></script>
     <script src="assets/js/widget.js" defer></script>

@@ -1,0 +1,6 @@
+.github
+scripts
+docs
+README.md
+DEPLOYMENT.md
+netlify.toml
