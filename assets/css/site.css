@@ -2184,3 +2184,19 @@
 picture {
   display: contents;
 }
+
+@media (max-width: 639px) {
+  .gallery-controls {
+    flex-wrap: wrap;
+    row-gap: 12px;
+  }
+
+  .gallery-pagination {
+    flex: 1 0 100%;
+    justify-content: center;
+  }
+
+  .gallery-controls > :last-child {
+    margin-left: auto;
+  }
+}
