@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hotel-lapka-rust.vercel.app/sitemap.xml
