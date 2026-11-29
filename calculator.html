@@ -8,8 +8,10 @@
       content="Орієнтовна вартість залежно від тарифу, тривалості та додаткових послуг."
     />
     <title>Калькулятор вартості — Готель Лапка</title>
+    <link rel="canonical" href="https://hotel-lapka-rust.vercel.app/calculator.html">
+    <meta name="theme-color" content="#49664E">
     <link rel="icon" href="assets/icons/brand.webp" type="image/webp" />
-    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/site.css">
   </head>
   <body class="flex min-h-dvh flex-col bg-paper font-sans text-ink">
     <a
@@ -18,97 +20,22 @@
       >Перейти до вмісту</a
     >
     <header class="sticky top-0 z-30 border-b border-line bg-paper">
-      <div
-        class="mx-auto flex min-h-19 w-full max-w-shell items-center justify-between gap-5 px-5 sm:px-8 lg:min-h-23"
-      >
-        <a
-          href="index.html"
-          class="flex shrink-0 items-center gap-2.5 rounded-sm"
-        >
-          <img
-            src="assets/icons/brand.webp"
-            alt=""
-            width="192"
-            height="146"
-            class="h-10 w-12 object-contain lg:h-12 lg:w-14"
-          />
+      <div class="mx-auto flex min-h-19 w-full max-w-shell items-center justify-between gap-5 px-5 sm:px-8 lg:min-h-23">
+        <a href="index.html" class="flex shrink-0 items-center gap-2.5 rounded-sm">
+          <img src="assets/icons/brand-112.webp" alt="" width="112" height="85" class="h-10 w-12 object-contain lg:h-12 lg:w-14">
           <span class="text-base leading-tight font-bold sm:text-lg">
             Готель Лапка
-            <small class="mt-1 block text-xs font-normal text-muted"
-              >Турбота, коли ви далеко</small
-            >
+            <small class="mt-1 block text-xs font-normal text-muted">Турбота, коли ви далеко</small>
           </span>
         </a>
-        <nav
-          id="site-menu"
-          aria-label="Головна навігація"
-          class="absolute inset-x-0 top-full hidden max-h-[calc(100dvh-4.75rem)] overflow-y-auto border-b border-line bg-paper px-5 py-3 shadow-card sm:px-8 lg:static lg:block lg:max-h-none lg:overflow-visible lg:border-0 lg:p-0 lg:shadow-none"
-        >
-          <ul
-            class="flex flex-col lg:flex-row lg:items-center lg:gap-2 xl:gap-3"
-          >
-            <li>
-              <a
-                href="conditions.html"
-                class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand"
-                >Умови</a
-              >
-            </li>
-            <li>
-              <a
-                href="services.html"
-                class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand"
-                >Послуги</a
-              >
-            </li>
-            <li>
-              <a
-                aria-current="page"
-                href="calculator.html"
-                class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand"
-                >Калькулятор</a
-              >
-            </li>
-            <li>
-              <a
-                href="reviews.html"
-                class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand"
-                >Відгуки</a
-              >
-            </li>
-            <li>
-              <a
-                href="application.html"
-                class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand"
-                >Залишити заявку</a
-              >
-            </li>
-          </ul>
-        </nav>
+        <nav id="site-menu" aria-label="Головна навігація" class="absolute inset-x-0 top-full hidden max-h-[calc(100dvh-4.75rem)] overflow-y-auto border-b border-line bg-paper px-5 py-3 shadow-card sm:px-8 lg:static lg:block lg:max-h-none lg:overflow-visible lg:border-0 lg:p-0 lg:shadow-none">
+          <ul class="flex flex-col lg:flex-row lg:items-center lg:gap-1 xl:gap-2"><li><a href="conditions.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Умови</a></li><li><a href="services.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Послуги</a></li><li><a aria-current="page" href="calculator.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Калькулятор</a></li><li><a href="gallery.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Галерея</a></li><li><a href="reviews.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Відгуки</a></li><li><a href="contacts.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Контакти</a></li><li><a href="application.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Заявка</a></li></ul></nav>
         <div class="hidden shrink-0 xl:block">
-          <a
-            href="calculator.html"
-            class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed focus-visible:outline-brand"
-          >
-            Розрахувати вартість <span aria-hidden="true">→</span>
-          </a>
+          <a href="calculator.html" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed focus-visible:outline-brand">
+            Розрахувати вартість </a>
         </div>
-        <button
-          type="button"
-          class="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-full border border-input text-ink transition-colors hover:bg-sand/60 lg:hidden"
-          aria-label="Відкрити меню"
-          aria-expanded="false"
-          aria-controls="site-menu"
-          data-menu-toggle
-        >
-          <svg
-            class="size-5"
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.7"
-          >
+        <button type="button" class="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-full border border-input text-ink transition-colors hover:bg-sand/60 lg:hidden" aria-label="Відкрити меню" aria-expanded="false" aria-controls="site-menu" data-menu-toggle>
+          <svg class="size-5" aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
             <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"></path>
           </svg>
         </button>
@@ -347,23 +274,93 @@
           </div>
         </div>
       </section>
+      <section id="food-planner" aria-labelledby="food-heading" class="py-10 md:py-14 lg:py-16 scroll-mt-24">
+        <div class="mx-auto w-full max-w-shell px-5 sm:px-8">
+          <div class="mb-6 flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between lg:gap-8">
+            <div>
+              <span class="text-[0.7rem] font-bold tracking-[0.11em] text-brand uppercase">Збираємо речі</span>
+              <h2 id="food-heading" class="text-2xl leading-tight lg:text-3xl">Скільки корму взяти з собою</h2>
+            </div>
+            <p class="max-w-xl leading-relaxed text-muted">
+              Ми годуємо вашим звичним кормом. Вкажіть денну порцію й тривалість перебування — калькулятор порахує вагу та кількість упаковок.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 items-start gap-5 lg:grid-cols-[1.08fr_0.92fr] lg:gap-8" data-food-widget>
+            <form class="min-w-0 space-y-5 rounded-card border border-line bg-white p-5 shadow-card md:p-7" novalidate aria-describedby="food-form-note">
+              <p id="food-form-note" class="text-xs leading-relaxed text-muted">Порцію беріть з упаковки корму або з рекомендацій вашого ветеринара.</p>
+              <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                <div class="min-w-0 text-sm font-semibold">
+                  <label for="food-days">Кількість діб</label>
+                  <input id="food-days" name="days" data-field="days" type="number" inputmode="numeric" min="1" max="60" step="1" value="3" required aria-describedby="food-days-help food-days-error" aria-invalid="false" class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink transition-colors hover:border-ink motion-reduce:transition-none">
+                  <p id="food-days-help" class="mt-1 text-xs leading-relaxed font-normal text-muted">Ціле число від 1 до 60.</p>
+                  <p id="food-days-error" data-error="days" class="mt-1 text-sm font-semibold text-danger" hidden></p>
+                </div>
+                <div class="min-w-0 text-sm font-semibold">
+                  <label for="food-portion">Порція на добу, г</label>
+                  <input id="food-portion" name="portion" data-field="portion" type="number" inputmode="decimal" min="10" max="2000" step="any" value="150" required aria-describedby="food-portion-help food-portion-error" aria-invalid="false" class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink transition-colors hover:border-ink motion-reduce:transition-none">
+                  <p id="food-portion-help" class="mt-1 text-xs leading-relaxed font-normal text-muted">Сумарно за всі годування: від 10 до 2000&nbsp;г.</p>
+                  <p id="food-portion-error" data-error="portion" class="mt-1 text-sm font-semibold text-danger" hidden></p>
+                </div>
+              </div>
+              <div class="min-w-0 text-sm font-semibold">
+                <div class="flex items-center justify-between gap-3">
+                  <label for="food-pets">Скільки улюбленців їдять цей корм</label>
+                  <output id="food-pets-value" for="food-pets" class="min-w-8 rounded-full bg-moss px-2.5 py-0.5 text-center text-brand">1</output>
+                </div>
+                <input id="food-pets" name="pets" data-field="pets" type="range" min="1" max="3" step="1" value="1" class="mt-3 block w-full accent-brand">
+                <div class="mt-1 flex justify-between text-xs font-normal text-muted" aria-hidden="true"><span>1</span><span>2</span><span>3</span></div>
+              </div>
+              <div class="min-w-0 text-sm font-semibold">
+                <label for="food-pack">Розмір упаковки</label>
+                <select id="food-pack" name="pack" data-field="pack" aria-describedby="food-pack-error" aria-invalid="false" class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink transition-colors hover:border-ink motion-reduce:transition-none">
+                  <option value="85">Пауч або консерва · 85 г</option>
+                  <option value="400" selected>Пачка · 400 г</option>
+                  <option value="1500">Пакет · 1,5 кг</option>
+                  <option value="2000">Пакет · 2 кг</option>
+                  <option value="10000">Мішок · 10 кг</option>
+                </select>
+                <p id="food-pack-error" data-error="pack" class="mt-1 text-sm font-semibold text-danger" hidden></p>
+              </div>
+              <label class="flex min-h-11 cursor-pointer items-start gap-3 rounded-field border border-line px-3 py-2.5 text-sm has-checked:border-brand has-checked:bg-moss">
+                <input id="food-reserve" name="reserve" data-field="reserve" type="checkbox" class="mt-0.5 size-4 shrink-0 accent-brand">
+                <span><span class="font-semibold">Запас на 1 добу</span><span class="block text-muted">Якщо перебування продовжиться або забір перенесеться.</span></span>
+              </label>
+            </form>
+            <aside class="min-w-0 rounded-card bg-ink p-5 text-paper shadow-card md:p-7" aria-labelledby="food-result-title">
+              <h3 id="food-result-title" class="text-xl leading-tight">Покладіть у сумку</h3>
+              <div aria-live="polite" aria-atomic="true">
+                <p id="food-warning" data-out="warning" class="mt-4 rounded-field bg-danger/25 px-3 py-2 text-sm text-paper" hidden>Виправте поля з помилками, щоб побачити розрахунок.</p>
+                <div id="food-result" data-out="result">
+                  <p id="food-packs" data-out="packs" class="mt-4 text-4xl leading-tight font-bold break-words sm:text-5xl">2 пачки</p>
+                  <p id="food-packs-note" data-out="packsNote" class="mt-1 text-sm text-sand">по 400 г</p>
+                  <dl class="mt-5 space-y-2 border-t border-sand/35 pt-4 text-sm">
+                    <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                      <dt>Корму на все перебування</dt>
+                      <dd id="food-total" data-out="total" class="font-semibold">450 г</dd>
+                    </div>
+                    <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                      <dt>Розрахунок</dt>
+                      <dd id="food-formula" data-out="formula" class="font-semibold">150 г × 1 улюбленець × 3 доби</dd>
+                    </div>
+                    <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                      <dt>Залишиться в упаковках</dt>
+                      <dd id="food-left" data-out="left" class="font-semibold">350 г</dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+              <p class="mt-5 text-xs leading-relaxed text-sand">Підпишіть упаковки іменем улюбленця, а порції на кожне годування опишіть у заявці.</p>
+            </aside>
+          </div>
+        </div>
+      </section>
     </main>
     <footer class="bg-ink py-10 text-paper md:py-14">
       <div class="mx-auto w-full max-w-shell px-5 sm:px-8">
         <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
           <div>
-            <a
-              href="index.html"
-              class="inline-flex min-h-11 items-center gap-2.5 rounded-sm text-lg font-bold"
-            >
-              <img
-                src="assets/icons/brand.webp"
-                alt=""
-                loading="lazy"
-                width="192"
-                height="146"
-                class="h-10 w-12 rounded-md bg-paper object-contain"
-              />
+            <a href="index.html" class="inline-flex min-h-11 items-center gap-2.5 rounded-sm text-lg font-bold">
+              <img src="assets/icons/brand-112.webp" alt="" loading="lazy" width="112" height="85" class="h-10 w-12 rounded-md bg-paper object-contain">
               Готель Лапка
             </a>
             <p class="mt-4 max-w-xs text-sm leading-relaxed text-sand">
@@ -378,25 +375,19 @@
             <nav class="mt-2" aria-label="Навігація у підвалі">
               <ul class="space-y-0.5 text-sm">
                 <li>
-                  <a
-                    href="conditions.html"
-                    class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper"
-                    >Умови проживання</a
-                  >
+                  <a href="index.html" class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Головна</a>
                 </li>
                 <li>
-                  <a
-                    href="services.html"
-                    class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper"
-                    >Послуги й тарифи</a
-                  >
+                  <a href="conditions.html" class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Умови проживання</a>
                 </li>
                 <li>
-                  <a
-                    href="reviews.html"
-                    class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper"
-                    >Відгуки</a
-                  >
+                  <a href="services.html" class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Послуги й тарифи</a>
+                </li>
+                <li>
+                  <a href="gallery.html" class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Галерея</a>
+                </li>
+                <li>
+                  <a href="reviews.html" class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Відгуки</a>
                 </li>
               </ul>
             </nav>
@@ -406,27 +397,18 @@
               Проживання
             </h2>
             <ul class="mt-2 space-y-0.5 text-sm">
-              <li>
-                <a
-                  href="service-cats.html"
-                  class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper"
-                  >Для котів</a
-                >
-              </li>
-              <li>
-                <a
-                  href="service-dogs.html"
-                  class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper"
-                  >Для собак</a
-                >
-              </li>
-              <li>
-                <a
-                  href="calculator.html"
-                  class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper"
-                  >Калькулятор вартості</a
-                >
-              </li>
+                <li>
+                  <a href="service-cats.html" class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Для котів</a>
+                </li>
+                <li>
+                  <a href="service-dogs.html" class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Для собак</a>
+                </li>
+                <li>
+                  <a href="calculator.html" class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Калькулятор вартості</a>
+                </li>
+                <li>
+                  <a href="calculator.html#food-planner" class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Калькулятор корму</a>
+                </li>
             </ul>
           </div>
           <div>
@@ -436,11 +418,9 @@
             <p class="mt-3 text-sm leading-relaxed text-sand">
               Розкажіть про улюбленця та бажані дати.
             </p>
-            <a
-              href="application.html"
-              class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper mt-2 font-semibold"
-              >Залишити заявку <span aria-hidden="true">→</span></a
-            >
+            <a href="application.html" class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper mt-2 font-semibold">Залишити заявку </a>
+            <a href="contacts.html#feedback" class="flex min-h-11 w-fit items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Поставити запитання</a>
+            <a href="contacts.html" class="flex min-h-11 w-fit items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Контакти</a>
           </div>
         </div>
         <p class="mt-8 border-t border-sand/35 pt-5 text-sm text-sand">
@@ -450,5 +430,6 @@
     </footer>
 
     <script src="assets/js/app.js" defer></script>
+    <script src="assets/js/widget.js" defer></script>
   </body>
 </html>
