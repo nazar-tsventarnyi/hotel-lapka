@@ -2,9 +2,11 @@ document.addEventListener("DOMContentLoaded", () => {
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   const gallery = document.querySelector(".gallery-swiper");
+  let swiper = null;
+  let userPaused = reduceMotion;
   if (gallery && typeof Swiper !== "undefined") {
-    const swiper = new Swiper(gallery, {
-      loop: true,
+    swiper = new Swiper(gallery, {
+      rewind: true,
       speed: reduceMotion ? 0 : 600,
       spaceBetween: 16,
       slidesPerView: 1,
@@ -40,13 +42,10 @@ document.addEventListener("DOMContentLoaded", () => {
       toggle.disabled = true;
     } else {
       toggle.addEventListener("click", () => {
-        if (swiper.autoplay.running) {
-          swiper.autoplay.stop();
-          setToggle(true);
-        } else {
-          swiper.autoplay.start();
-          setToggle(false);
-        }
+        userPaused = !userPaused;
+        if (userPaused) swiper.autoplay.stop();
+        else swiper.autoplay.start();
+        setToggle(userPaused);
       });
     }
   }
@@ -55,7 +54,18 @@ document.addEventListener("DOMContentLoaded", () => {
     Fancybox.bind('[data-fancybox="lapka-gallery"]', {
       Carousel: { transition: reduceMotion ? false : "fade" },
       Images: { zoom: true, Panzoom: { maxScale: 3 } },
+      Hash: false,
       Thumbs: { type: "classic" },
+      on: {
+        init: () => {
+          if (swiper && swiper.autoplay) swiper.autoplay.stop();
+        },
+        close: (fancybox) => {
+          const slide = fancybox.getSlide();
+          if (swiper && slide && Number.isInteger(slide.index)) swiper.slideTo(slide.index);
+          if (swiper && swiper.autoplay && !userPaused) swiper.autoplay.start();
+        },
+      },
       Toolbar: {
         display: { left: ["infobar"], middle: ["zoomIn", "zoomOut"], right: ["slideshow", "fullscreen", "close"] },
       },
