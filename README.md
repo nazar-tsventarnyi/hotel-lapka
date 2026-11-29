@@ -46,6 +46,8 @@ python -m http.server 5500
 
 Наявна адреса Netlify з ЛР № 7: <https://hotel-lapka.netlify.app/>.
 
+Адреса на Vercel (ЛР № 9): <https://hotel-lapka-rust.vercel.app/>.
+
 **GitHub Pages:** Settings → Pages → Deploy from a branch → `main` → `/(root)` → Save.
 
 
