@@ -8,7 +8,10 @@
     <link rel="icon" href="assets/icons/brand.webp" type="image/webp">
     <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/lab7.css">
-    <link rel="stylesheet" href="assets/css/lab9.css"><meta name="theme-color" content="#49664E"></head>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
+    <link rel="stylesheet" href="assets/css/lab9.css">
+    <link rel="stylesheet" href="assets/css/lab10.css"><meta name="theme-color" content="#49664E"></head>
   <body class="flex min-h-dvh flex-col bg-paper font-sans text-ink">
     <a href="#main-content" class="sr-only z-50 rounded-card bg-white px-4 py-2 text-brand focus-visible:not-sr-only focus-visible:fixed focus-visible:top-2 focus-visible:left-2">Перейти до вмісту</a>
     <header class="sticky top-0 z-30 border-b border-line bg-paper">
@@ -21,7 +24,7 @@
           </span>
         </a>
         <nav id="site-menu" aria-label="Головна навігація" class="absolute inset-x-0 top-full hidden max-h-[calc(100dvh-4.75rem)] overflow-y-auto border-b border-line bg-paper px-5 py-3 shadow-card sm:px-8 lg:static lg:block lg:max-h-none lg:overflow-visible lg:border-0 lg:p-0 lg:shadow-none">
-          <ul class="flex flex-col lg:flex-row lg:items-center lg:gap-2 xl:gap-3"><li><a href="#about" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Про нас</a></li><li><a href="#conditions" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Умови</a></li><li><a href="#services" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Послуги</a></li><li><a href="#media" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Медіа</a></li><li><a href="#contacts" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Контакти</a></li><li><a href="#feedback" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Зв’язок</a></li></ul></nav>
+          <ul class="flex flex-col lg:flex-row lg:items-center lg:gap-2 xl:gap-3"><li><a href="#about" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Про нас</a></li><li><a href="#conditions" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Умови</a></li><li><a href="#services" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Послуги</a></li><li><a href="#gallery" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Галерея</a></li><li><a href="#media" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Медіа</a></li><li><a href="#contacts" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Контакти</a></li><li><a href="#feedback" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Зв’язок</a></li></ul></nav>
         <div class="hidden shrink-0 xl:block">
           <a href="#calculator" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed focus-visible:outline-brand">
             Розрахувати вартість </a>
@@ -43,6 +46,10 @@
             <h1 id="hero-title" class="text-[2.35rem] leading-[1.1] sm:text-5xl lg:text-[3.75rem]">
               Турботливий готель для домашніх тварин
             </h1>
+            <p class="mt-4 min-h-[3.5rem] text-lg leading-snug font-semibold text-brand sm:min-h-0 lg:text-xl">
+              <span aria-hidden="true">Для вашого улюбленця — <span id="typed-text" class="typed-text">щоденний догляд.</span></span>
+              <span class="sr-only">Для вашого улюбленця — щоденний догляд, прогулянки за розпорядком, звичний корм, фотооновлення та індивідуальна гра.</span>
+            </p>
             <p class="mt-5 max-w-md text-base leading-relaxed text-muted lg:mt-6 lg:text-lg">
               Ознайомтеся з умовами проживання та заздалегідь розрахуйте
               вартість перебування вашого улюбленця.
@@ -389,7 +396,136 @@
           </div>
         </div>
       </section>
-      <section id="media" aria-labelledby="media-title" class="py-10 md:py-14 lg:py-16 scroll-mt-24">
+      <section id="gallery" aria-labelledby="gallery-title" class="bg-moss/70 py-10 md:py-14 lg:py-16 scroll-mt-24">
+      <div class="mx-auto w-full max-w-shell px-5 sm:px-8">
+        <div class="mb-6 flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between lg:gap-8">
+          <div class="max-w-2xl">
+            <p class="mb-3 text-sm font-semibold text-brand">ГАЛЕРЕЯ</p>
+            <h2 id="gallery-title" class="text-2xl leading-tight lg:text-3xl">Як минає день у «Лапці»</h2>
+            <p class="mt-4 leading-relaxed text-muted">Гортайте фото або натисніть на будь-яке, щоб переглянути його збільшеним.</p>
+          </div>
+          <p class="text-xs leading-relaxed text-muted lg:max-w-xs lg:text-right">Перше фото — концепт інтер’єру готелю, інші — ілюстративні фото з Unsplash.</p>
+        </div>
+        <div class="swiper gallery-swiper" aria-label="Галерея фото готелю">
+          <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card">
+                  <a href="assets/images/lapka-interior.webp" data-fancybox="lapka-gallery" data-caption="Світла кімната відпочинку. Окремі лежанки для котів і собак у спокійному просторі." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Світла кімната відпочинку»">
+                    <img src="assets/images/lapka-interior.webp" alt="Кіт і собака відпочивають у лежанках у світлій кімнаті" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
+                    <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card" aria-hidden="true">
+                      <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                    </span>
+                  </a>
+                  <figcaption class="flex-1 p-5">
+                    <h3 class="text-lg leading-tight">Світла кімната відпочинку</h3>
+                    <p class="mt-2 text-sm leading-relaxed text-muted">Окремі лежанки для котів і собак у спокійному просторі.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="swiper-slide">
+                <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card">
+                  <a href="https://images.unsplash.com/photo-1541188495357-ad2dc89487f4?w=1600&auto=format&q=80" data-fancybox="lapka-gallery" data-caption="Індивідуальне місце для кота. Власна лежанка та тиша, щоб кіт швидше звик до нового місця." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Індивідуальне місце для кота»">
+                    <img src="https://images.unsplash.com/photo-1541188495357-ad2dc89487f4?w=800&h=600&fit=crop&auto=format&q=75" alt="Рудий кіт спить у м’якій білій лежанці" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
+                    <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card" aria-hidden="true">
+                      <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                    </span>
+                  </a>
+                  <figcaption class="flex-1 p-5">
+                    <h3 class="text-lg leading-tight">Індивідуальне місце для кота</h3>
+                    <p class="mt-2 text-sm leading-relaxed text-muted">Власна лежанка та тиша, щоб кіт швидше звик до нового місця.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="swiper-slide">
+                <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card">
+                  <a href="https://images.unsplash.com/photo-1530700131180-d43d9b8cc41f?w=1600&auto=format&q=80" data-fancybox="lapka-gallery" data-caption="Прогулянки за розпорядком. Песики гуляють у звичний для них час і в комфортному темпі." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Прогулянки за розпорядком»">
+                    <img src="https://images.unsplash.com/photo-1530700131180-d43d9b8cc41f?w=800&h=600&fit=crop&auto=format&q=75" alt="Золотистий ретривер на прогулянці на повідку" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
+                    <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card" aria-hidden="true">
+                      <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                    </span>
+                  </a>
+                  <figcaption class="flex-1 p-5">
+                    <h3 class="text-lg leading-tight">Прогулянки за розпорядком</h3>
+                    <p class="mt-2 text-sm leading-relaxed text-muted">Песики гуляють у звичний для них час і в комфортному темпі.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="swiper-slide">
+                <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card">
+                  <a href="https://images.unsplash.com/photo-1695023267262-7f4ab64152b2?w=1600&auto=format&q=80" data-fancybox="lapka-gallery" data-caption="Звичний корм за вашим планом. Годуємо тим кормом і в ті години, які ви вказали в заявці." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Звичний корм за вашим планом»">
+                    <img src="https://images.unsplash.com/photo-1695023267262-7f4ab64152b2?w=800&h=600&fit=crop&auto=format&q=75" alt="Пес їсть корм із металевої миски" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
+                    <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card" aria-hidden="true">
+                      <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                    </span>
+                  </a>
+                  <figcaption class="flex-1 p-5">
+                    <h3 class="text-lg leading-tight">Звичний корм за вашим планом</h3>
+                    <p class="mt-2 text-sm leading-relaxed text-muted">Годуємо тим кормом і в ті години, які ви вказали в заявці.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="swiper-slide">
+                <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card">
+                  <a href="https://images.unsplash.com/photo-1545249390-6bdfa286032f?w=1600&auto=format&q=80" data-fancybox="lapka-gallery" data-caption="Індивідуальна гра. Додаткова послуга: час для гри з іграшками та кігтеточкою." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Індивідуальна гра»">
+                    <img src="https://images.unsplash.com/photo-1545249390-6bdfa286032f?w=800&h=600&fit=crop&auto=format&q=75" alt="Кошеня грає з іграшкою на кігтеточці" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
+                    <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card" aria-hidden="true">
+                      <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                    </span>
+                  </a>
+                  <figcaption class="flex-1 p-5">
+                    <h3 class="text-lg leading-tight">Індивідуальна гра</h3>
+                    <p class="mt-2 text-sm leading-relaxed text-muted">Додаткова послуга: час для гри з іграшками та кігтеточкою.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="swiper-slide">
+                <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card">
+                  <a href="https://images.unsplash.com/photo-1598397678815-c5dc869035b8?w=1600&auto=format&q=80" data-fancybox="lapka-gallery" data-caption="Щоденний догляд і відпочинок. Стежимо за самопочуттям та спокійним сном улюбленця." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Щоденний догляд і відпочинок»">
+                    <img src="https://images.unsplash.com/photo-1598397678815-c5dc869035b8?w=800&h=600&fit=crop&auto=format&q=75" alt="Німецька вівчарка спить на сірій лежанці" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
+                    <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card" aria-hidden="true">
+                      <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                    </span>
+                  </a>
+                  <figcaption class="flex-1 p-5">
+                    <h3 class="text-lg leading-tight">Щоденний догляд і відпочинок</h3>
+                    <p class="mt-2 text-sm leading-relaxed text-muted">Стежимо за самопочуттям та спокійним сном улюбленця.</p>
+                  </figcaption>
+                </figure>
+              </div>
+              <div class="swiper-slide">
+                <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card">
+                  <a href="https://images.unsplash.com/photo-1573435567032-ff5982925350?w=1600&auto=format&q=80" data-fancybox="lapka-gallery" data-caption="Фотооновлення для власника. За бажанням щодня надсилаємо фото, щоб ви були спокійні." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Фотооновлення для власника»">
+                    <img src="https://images.unsplash.com/photo-1573435567032-ff5982925350?w=800&h=600&fit=crop&auto=format&q=75" alt="Смугастий кіт і пес поруч на дивані" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
+                    <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card" aria-hidden="true">
+                      <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                    </span>
+                  </a>
+                  <figcaption class="flex-1 p-5">
+                    <h3 class="text-lg leading-tight">Фотооновлення для власника</h3>
+                    <p class="mt-2 text-sm leading-relaxed text-muted">За бажанням щодня надсилаємо фото, щоб ви були спокійні.</p>
+                  </figcaption>
+                </figure>
+              </div>
+          </div>
+        </div>
+        <div class="mt-6 flex items-center justify-between gap-4">
+          <div class="gallery-pagination flex flex-wrap items-center gap-1"></div>
+          <div class="flex shrink-0 items-center gap-2">
+            <button type="button" class="gallery-autoplay inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-input bg-white text-brand transition-colors hover:bg-sand/60 disabled:opacity-40 motion-reduce:transition-none" aria-pressed="false" aria-label="Зупинити автопрокрутку">
+              <svg class="size-5" data-icon="pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+              <svg class="hidden size-5" data-icon="play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>
+            </button>
+            <button type="button" class="gallery-prev inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-input bg-white text-brand transition-colors hover:bg-sand/60 disabled:opacity-40 motion-reduce:transition-none" aria-label="Попередній слайд">
+              <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button type="button" class="gallery-next inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-input bg-white text-brand transition-colors hover:bg-sand/60 disabled:opacity-40 motion-reduce:transition-none" aria-label="Наступний слайд">
+              <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="media" aria-labelledby="media-title" class="py-10 md:py-14 lg:py-16 scroll-mt-24">
   <div class="mx-auto w-full max-w-shell px-5 sm:px-8">
     <p class="mb-3 text-sm font-semibold text-brand">ПЕРЕД ЗНАЙОМСТВОМ</p>
     <h2 id="media-title" class="text-2xl leading-tight lg:text-3xl">Корисно для власників</h2>
@@ -678,6 +814,9 @@
                 <li>
                   <a href="#reviews" class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Відгуки</a>
                 </li>
+                <li>
+                  <a href="#gallery" class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Галерея</a>
+                </li>
               </ul>
             </nav>
           </div>
@@ -717,5 +856,9 @@
     <script src="assets/js/app.js" defer></script>
   <script src="assets/js/lab7.js" defer></script>
     <script src="assets/js/validation.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js" defer></script>
+    <script src="assets/js/lab10.js" defer></script>
   </body>
 </html>
