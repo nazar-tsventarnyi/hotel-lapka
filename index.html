@@ -20,6 +20,7 @@
     <meta property="og:image:alt" content="Кіт і собака відпочивають у лежанках у світлій кімнаті">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="assets/css/site.css">
+    <script src="assets/js/theme.js"></script>
   </head>
   <body class="flex min-h-dvh flex-col bg-paper font-sans text-ink">
     <a href="#main-content" class="sr-only z-50 rounded-card bg-white px-4 py-2 text-brand focus-visible:not-sr-only focus-visible:fixed focus-visible:top-2 focus-visible:left-2">Перейти до вмісту</a>
@@ -38,11 +39,17 @@
           <a href="calculator.html" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed focus-visible:outline-brand">
             Розрахувати вартість </a>
         </div>
-        <button type="button" class="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-full border border-input text-ink transition-colors hover:bg-sand/60 lg:hidden" aria-label="Відкрити меню" aria-expanded="false" aria-controls="site-menu" data-menu-toggle>
-          <svg class="size-5" aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
-            <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"></path>
-          </svg>
-        </button>
+        <div class="header-actions">
+          <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Увімкнути темну тему" title="Увімкнути темну тему">
+            <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
+            <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg>
+          </button>
+          <button type="button" class="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-full border border-input text-ink transition-colors hover:bg-sand/60 lg:hidden" aria-label="Відкрити меню" aria-expanded="false" aria-controls="site-menu" data-menu-toggle>
+            <svg class="size-5" aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
       </div>
     </header>
     <main id="main-content" tabindex="-1" class="flex-1">
@@ -196,14 +203,10 @@
     </ul>
   </div></section><section class="pt-4 pb-10 md:pb-14 lg:pb-16 scroll-mt-24" id="conditions" aria-labelledby="conditions-heading">
         <div class="mx-auto grid w-full max-w-shell grid-cols-1 gap-6 px-5 sm:px-8 lg:grid-cols-2">
-          <figure class="self-center overflow-hidden rounded-card border border-line bg-white">
-            <picture>
-              <source type="image/avif" srcset="assets/images/lapka-interior-640.avif 640w, assets/images/lapka-interior-960.avif 960w, assets/images/lapka-interior-1280.avif 1280w, assets/images/lapka-interior-1672.avif 1672w" sizes="(min-width: 1024px) 560px, 100vw">
-              <source type="image/webp" srcset="assets/images/lapka-interior-640.webp 640w, assets/images/lapka-interior-960.webp 960w, assets/images/lapka-interior-1280.webp 1280w, assets/images/lapka-interior.webp 1672w" sizes="(min-width: 1024px) 560px, 100vw">
-              <img src="assets/images/lapka-interior-960.webp" width="1672" height="941" alt="Ілюстрація концепції затишного простору для кота та собаки" loading="lazy">
-            </picture>
+          <figure class="self-center overflow-hidden rounded-card border border-line bg-white reveal">
+            <img src="https://images.unsplash.com/photo-1692866128290-1840f1cbd593?w=960&h=640&fit=crop&auto=format&q=75" srcset="https://images.unsplash.com/photo-1692866128290-1840f1cbd593?w=640&h=427&fit=crop&auto=format&q=75 640w, https://images.unsplash.com/photo-1692866128290-1840f1cbd593?w=960&h=640&fit=crop&auto=format&q=75 960w, https://images.unsplash.com/photo-1692866128290-1840f1cbd593?w=1280&h=853&fit=crop&auto=format&q=75 1280w" sizes="(min-width: 1024px) 560px, 100vw" width="960" height="640" alt="Кіт відпочиває на ліжку біля світлого вікна" loading="lazy" class="aspect-[3/2] w-full object-cover">
             <figcaption class="border-t border-line px-4 py-2 text-xs text-muted">
-              Ілюстрація концепції
+              Ілюстративне фото · Unsplash
             </figcaption>
           </figure>
           <div class="self-center">
@@ -476,20 +479,65 @@
               <h2 id="reviews-heading" class="text-2xl leading-tight lg:text-3xl">
                 Кожна історія починається з довіри
               </h2>
+              <div class="mt-3"><p class="reviews-note"><svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v.01M12 11v5"/></svg>Демонстраційні відгуки: навчальний проєкт, імена та історії вигадані.</p></div>
+            </div>
+            <a class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sm font-semibold text-brand underline underline-offset-4 hover:text-brand-hover" href="reviews.html">Усі відгуки й форма</a>
+          </div>
+          <div class="reviews-carousel reveal" data-reviews-carousel role="region" aria-roledescription="карусель" aria-label="Відгуки власників">
+            <div class="reviews-track" data-reviews-track tabindex="0" aria-live="off">
+              <article class="review-card" aria-label="Відгук від Олена">
+                <div class="review-stars" role="img" aria-label="Оцінка 5 з 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg></div>
+                <p class="review-text">Мурчик зазвичай ховається від гостей, а тут уже на другий день вийшов до вікна. Щоранку отримувала фото — це дуже заспокоювало під час відрядження.</p>
+                <span class="review-tag">Для котів · 5 діб</span>
+                <div class="review-meta"><span class="review-avatar" aria-hidden="true">О</span><div><p class="review-name">Олена</p><p class="review-pet">кіт Мурчик</p></div></div>
+              </article>
+              <article class="review-card" aria-label="Відгук від Андрій">
+                <div class="review-stars" role="img" aria-label="Оцінка 5 з 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg></div>
+                <p class="review-text">Бакс повернувся спокійним і ситим. Сподобалось, що прогулянки були в звичний для нього час, а корм — саме той, який ми принесли.</p>
+                <span class="review-tag">Для собак · 7 діб</span>
+                <div class="review-meta"><span class="review-avatar" aria-hidden="true">А</span><div><p class="review-name">Андрій</p><p class="review-pet">пес Бакс</p></div></div>
+              </article>
+              <article class="review-card" aria-label="Відгук від Ірина">
+                <div class="review-stars" role="img" aria-label="Оцінка 5 з 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg></div>
+                <p class="review-text">Перед заїздом детально розпитали про звички й ліки. Калькулятор показав ціну наперед — жодних сюрпризів під час виїзду.</p>
+                <span class="review-tag">Для котів · 3 доби</span>
+                <div class="review-meta"><span class="review-avatar" aria-hidden="true">І</span><div><p class="review-name">Ірина</p><p class="review-pet">кішка Ліра</p></div></div>
+              </article>
+              <article class="review-card" aria-label="Відгук від Максим">
+                <div class="review-stars" role="img" aria-label="Оцінка 4 з 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="is-off"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg></div>
+                <p class="review-text">Джек дуже активний, тож індивідуальна гра стала порятунком. Єдине побажання — частіше надсилати короткі відео, а не лише фото.</p>
+                <span class="review-tag">Для собак · 4 доби</span>
+                <div class="review-meta"><span class="review-avatar" aria-hidden="true">М</span><div><p class="review-name">Максим</p><p class="review-pet">бігль Джек</p></div></div>
+              </article>
+              <article class="review-card" aria-label="Відгук від Софія">
+                <div class="review-stars" role="img" aria-label="Оцінка 5 з 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg></div>
+                <p class="review-text">Двох котів поселили поруч, як ми й просили. Тихо, чисто й без запахів — видно, що тут справді люблять тварин.</p>
+                <span class="review-tag">Для котів · 10 діб</span>
+                <div class="review-meta"><span class="review-avatar" aria-hidden="true">С</span><div><p class="review-name">Софія</p><p class="review-pet">коти Сіра й Тіша</p></div></div>
+              </article>
+              <article class="review-card" aria-label="Відгук від Тарас">
+                <div class="review-stars" role="img" aria-label="Оцінка 5 з 5"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg></div>
+                <p class="review-text">Залишали Чарлі вперше. Знайомство перед заїздом допомогло: він зайшов у кімнату без стресу й одразу ліг на лежанку.</p>
+                <span class="review-tag">Для собак · 2 доби</span>
+                <div class="review-meta"><span class="review-avatar" aria-hidden="true">Т</span><div><p class="review-name">Тарас</p><p class="review-pet">лабрадор Чарлі</p></div></div>
+              </article>
+            </div>
+          <div class="reviews-controls">
+            <div class="reviews-dots" data-reviews-dots aria-label="Вибір відгуку"></div>
+            <div class="flex shrink-0 items-center gap-2">
+              <button type="button" class="inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-input bg-white text-brand transition-colors hover:bg-sand/60 disabled:opacity-40 motion-reduce:transition-none" data-reviews-autoplay aria-pressed="false" aria-label="Зупинити автопрокрутку відгуків">
+                <svg class="size-5" data-icon="pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+                <svg class="hidden size-5" data-icon="play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>
+              </button>
+              <button type="button" class="inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-input bg-white text-brand transition-colors hover:bg-sand/60 disabled:opacity-40 motion-reduce:transition-none" data-reviews-prev aria-label="Попередній відгук">
+                <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <button type="button" class="inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-input bg-white text-brand transition-colors hover:bg-sand/60 disabled:opacity-40 motion-reduce:transition-none" data-reviews-next aria-label="Наступний відгук">
+                <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
             </div>
           </div>
-          <div class="grid items-start gap-4 rounded-card border border-line bg-white p-5 shadow-card sm:grid-cols-[auto_1fr] sm:p-7 lg:grid-cols-[auto_1fr_auto] lg:items-center">
-            <img class="size-13 shrink-0 object-contain" src="assets/icons/review.webp" alt="" width="96" height="96" loading="lazy">
-            <div>
-              <h3 class="text-xl leading-tight">
-                Тут з’являться історії власників
-              </h3>
-              <p class="mt-2 leading-relaxed text-muted">
-                Підтверджених відгуків поки немає. Перегляньте умови або залиште
-                запитання в заявці.
-              </p>
-            </div>
-            <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 motion-reduce:transition-none border-input text-ink hover:bg-sand/60 active:bg-sand focus-visible:outline-brand" href="#conditions">Переглянути умови</a>
+          <div class="reviews-progress" aria-hidden="true"><span></span></div>
           </div>
         </div>
       </section>
@@ -501,25 +549,21 @@
             <h2 id="gallery-title" class="text-2xl leading-tight lg:text-3xl">Як минає день у «Лапці»</h2>
             <p class="mt-4 leading-relaxed text-muted">Гортайте фото або натисніть на будь-яке, щоб переглянути його збільшеним.</p>
           </div>
-          <p class="text-xs leading-relaxed text-muted lg:max-w-xs lg:text-right">Перше фото — концепт інтер’єру готелю, інші — ілюстративні фото з Unsplash.</p>
+          <p class="text-xs leading-relaxed text-muted lg:max-w-xs lg:text-right">Ілюстративні фото з Unsplash.</p>
         </div>
         <div class="swiper gallery-swiper" aria-label="Галерея фото готелю">
           <div class="swiper-wrapper">
               <div class="swiper-slide">
                 <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card">
-                  <a href="assets/images/lapka-interior.webp" data-fancybox="lapka-gallery" data-caption="Світла кімната відпочинку. Окремі лежанки для котів і собак у спокійному просторі." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Світла кімната відпочинку»">
-                    <picture>
-                      <source type="image/avif" srcset="assets/images/lapka-interior-640.avif 640w, assets/images/lapka-interior-960.avif 960w, assets/images/lapka-interior-1280.avif 1280w, assets/images/lapka-interior-1672.avif 1672w" sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw">
-                      <source type="image/webp" srcset="assets/images/lapka-interior-640.webp 640w, assets/images/lapka-interior-960.webp 960w, assets/images/lapka-interior-1280.webp 1280w, assets/images/lapka-interior.webp 1672w" sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw">
-                      <img src="assets/images/lapka-interior-640.webp" alt="Кіт і собака відпочивають у лежанках у світлій кімнаті" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
-                    </picture>
+                  <a href="https://images.unsplash.com/photo-1708303364738-48188a0e050f?w=1600&auto=format&q=80" data-fancybox="lapka-gallery" data-caption="Власна лежанка для кожного. Окреме місце відпочинку, щоб улюбленець почувався як удома." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Власна лежанка для кожного»">
+                    <img src="https://images.unsplash.com/photo-1708303364738-48188a0e050f?w=800&h=600&fit=crop&auto=format&q=75" alt="Маленький песик сидить у своїй м’якій лежанці" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
                     <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card" aria-hidden="true">
                       <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
                     </span>
                   </a>
                   <figcaption class="flex-1 p-5">
-                    <h3 class="text-lg leading-tight">Світла кімната відпочинку</h3>
-                    <p class="mt-2 text-sm leading-relaxed text-muted">Окремі лежанки для котів і собак у спокійному просторі.</p>
+                    <h3 class="text-lg leading-tight">Власна лежанка для кожного</h3>
+                    <p class="mt-2 text-sm leading-relaxed text-muted">Окреме місце відпочинку, щоб улюбленець почувався як удома.</p>
                   </figcaption>
                 </figure>
               </div>
@@ -630,15 +674,19 @@
   <div class="mx-auto w-full max-w-shell px-5 sm:px-8">
     <p class="mb-3 text-sm font-semibold text-brand">ПЕРЕД ЗНАЙОМСТВОМ</p>
     <h2 id="media-title" class="text-2xl leading-tight lg:text-3xl">Корисно для власників</h2>
-    <p class="mt-3 max-w-3xl leading-relaxed text-muted">Погляньте на поради про денний догляд і перевірте погоду для прогулянки у Львові.</p>
+    <p class="mt-3 max-w-3xl leading-relaxed text-muted">Подивіться, як минає день улюбленця в «Лапці», і перевірте погоду для прогулянки у Львові.</p>
     <div class="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-2">
-      <figure class="min-w-0 rounded-card border border-line bg-white p-5 shadow-card md:p-7">
-        <h3 class="mb-4 text-xl leading-tight">Як обирати денний догляд</h3>
-        <!-- МЕДІА 1: YouTube. Адаптивний контейнер 16:9, доступна назва та lazy loading. -->
-        <div class="aspect-video overflow-hidden rounded-field bg-ink">
-          <iframe src="https://www.youtube-nocookie.com/embed/nIR0y02L6S0" title="Dog Daycare 101 — поради щодо денного догляду за собакою, Our Pets Health" class="h-full w-full border-0" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <figure class="min-w-0 rounded-card border border-line bg-white p-5 shadow-card md:p-7 reveal">
+        <h3 class="mb-4 text-xl leading-tight">Один день у «Лапці»</h3>
+        <!-- МЕДІА 1: власний анімований ролик (кожен кадр і музику згенеровано кодом). -->
+        <div class="film-frame aspect-video" data-film>
+          <video class="h-full w-full" controls playsinline preload="metadata" width="1920" height="1080" poster="assets/video/lapka-day-poster.webp" aria-describedby="film-caption-index">
+            <source src="assets/video/lapka-day.mp4" type="video/mp4">
+            Ваш браузер не відтворює відео. <a href="assets/video/lapka-day.mp4">Завантажити ролик</a>.
+          </video>
+          <span class="film-badge" aria-hidden="true"><i></i>30 с · анімація</span>
         </div>
-        <figcaption class="mt-3 text-sm leading-relaxed text-muted">Our Pets Health · англійською. Відео стороннього автора, не зйомка готелю. <a class="font-semibold text-brand underline" href="https://www.youtube.com/watch?v=nIR0y02L6S0" target="_blank" rel="noopener noreferrer">Відкрити на YouTube</a>.</figcaption>
+        <figcaption id="film-caption-index" class="mt-3 text-sm leading-relaxed text-muted">Анімований ролик готелю: заїзд, сніданок за планом, прогулянка, гра, фото для власника й спокійний сон. Кожна подія в кадрі звучить у музиці.</figcaption>
       </figure>
       <!-- МЕДІА 2: динамічний інформер Open-Meteo. Дані запитуються через Fetch API. -->
       <aside id="weather-widget" aria-labelledby="weather-title" class="min-w-0 rounded-card border border-line bg-moss p-5 shadow-card md:p-7">
@@ -843,7 +891,7 @@
               <p id="fb-agreement-error" class="mt-1 hidden pl-8 text-sm font-semibold text-red-700"></p>
               <details class="mt-2 pl-8 text-sm text-muted">
                 <summary class="inline-flex min-h-11 cursor-pointer items-center rounded-sm font-semibold text-brand underline underline-offset-4">Політика конфіденційності коротко</summary>
-                <p class="mt-1 leading-relaxed">У навчальній версії сайту дані не передаються на сервер і не зберігаються: після перевірки форма очищується. У робочій версії ім’я, пошту й телефон використовували б лише для відповіді на ваше звернення.</p>
+                <p class="mt-1 leading-relaxed">У навчальній версії сайту дані не передаються на сервер і не зберігаються: після перевірки форма очищується. У робочій версії ім’я, пошту й телефон використовували б лише для відповіді на ваше звернення. <a class="font-semibold text-brand underline underline-offset-4" href="privacy.html">Повна політика конфіденційності</a>.</p>
               </details>
             </div>
 
@@ -955,9 +1003,10 @@
             <a href="contacts.html" class="flex min-h-11 w-fit items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Контакти</a>
           </div>
         </div>
-        <p class="mt-8 border-t border-sand/35 pt-5 text-sm text-sand">
-          © 2026 Готель Лапка
-        </p>
+        <div class="footer-legal mt-8 border-t border-sand/35 pt-5 text-sm text-sand">
+          <p>© 2026 Готель Лапка</p>
+          <a href="privacy.html" class="rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline">Політика конфіденційності</a>
+        </div>
       </div>
     </footer>
 
@@ -967,5 +1016,6 @@
     <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js" defer></script>
     <script src="assets/js/lab10.js" defer></script>
     <script src="assets/js/widget.js" defer></script>
+    <script src="assets/js/lab13.js" defer></script>
   </body>
 </html>

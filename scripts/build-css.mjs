@@ -1,6 +1,6 @@
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 
-const SOURCES = ["style.css", "lab7.css", "lab9.css", "lab10.css", "lab11.css", "lab12.css"];
+const SOURCES = ["style.css", "lab7.css", "lab9.css", "lab10.css", "lab11.css", "lab12.css", "lab13.css"];
 const TARGET = "assets/css/site.css";
 
 const bundle =

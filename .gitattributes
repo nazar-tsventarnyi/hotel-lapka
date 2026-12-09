@@ -6,3 +6,5 @@
 *.toml text eol=lf
 *.webp binary
 *.woff2 binary
+*.mp4 binary
+*.avif binary
