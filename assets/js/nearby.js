@@ -203,6 +203,13 @@
     ui.partnersLink.href = `?pet=${state.species}#catalog`;
     ui.partnersLink.dataset.filterPet = state.species;
 
+    // Перемальовуємо картки лише тоді, коли змінився їхній вміст (вид, розмір, особливості).
+    const servicesKey = `${state.species}|${state.size}|${[...state.needs].sort()}`;
+    if (ui.services.dataset.key === servicesKey) {
+      ui.result.setAttribute("aria-busy", "false");
+      return;
+    }
+    ui.services.dataset.key = servicesKey;
     ui.services.replaceChildren(
       ...services.map((service) => {
         const item = el("li", "flex flex-col rounded-card border border-line bg-white p-4 dark:bg-surface");
@@ -376,6 +383,9 @@
 
   pickerForm.addEventListener("submit", (event) => event.preventDefault());
   pickerForm.addEventListener("change", (event) => {
+    // Поле діб уже оброблено подією input; повторний рендер під час blur
+    // замінив би картки саме тоді, коли користувач натискає посилання в них.
+    if (event.target === ui.days) return;
     if (event.target.name === "species") renderSizes(pickerState().species);
     renderPicker();
   });
@@ -412,6 +422,7 @@
         : `${error.message} Спробуйте оновити сторінку пізніше.`;
       console.error("Каталог не завантажено:", error.message);
       ui.error.hidden = false;
+      delete ui.services.dataset.key;
       ui.services.replaceChildren(el("li", "text-sm text-muted sm:col-span-2", "Рекомендації з’являться після завантаження даних."));
       ui.sizeOptions.replaceChildren(el("p", "text-sm font-normal text-danger", "Не вдалося завантажити розміри."));
       ui.result.setAttribute("aria-busy", "false");
