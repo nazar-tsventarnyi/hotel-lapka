@@ -121,6 +121,7 @@
 }
 .reviews-carousel { position: relative; }
 .reviews-track {
+  overflow-anchor: none;
   display: flex;
   gap: 20px;
   overflow-x: auto;
@@ -327,6 +328,9 @@ details.rounded-field:hover {
   box-shadow: 0 22px 46px #000000cc, 0 0 0 1px var(--color-brand), 0 0 28px #8fd19e33;
 }
 :root[data-theme="dark"] details.rounded-field:hover { background-color: #17201a; }
+/* темні картки підсумку (bg-ink) зберігають темний фон під hover, інакше світлий текст зливається з фоном */
+.rounded-card.bg-ink:hover { background-color: var(--color-ink); }
+:root[data-theme="dark"] .rounded-card.bg-ink:hover { background-color: #121a14; }
 /* форми, відео й карта не підстрибують, щоб не заважати вводу */
 .rounded-card:has(input, select, textarea, iframe, video):hover { transform: none; }
 .reveal.rounded-card { transition: opacity 0.7s ease, translate 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background-color 0.2s ease; }

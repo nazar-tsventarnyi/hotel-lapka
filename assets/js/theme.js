@@ -42,6 +42,11 @@
     if (!saved()) apply(preferred());
   });
 
+  // Тема, обрана в іншій вкладці, одразу застосовується і тут.
+  window.addEventListener("storage", (event) => {
+    if (event.key === KEY) apply(preferred());
+  });
+
   const init = () => {
     apply(preferred());
     document.querySelectorAll("[data-theme-toggle]").forEach((button) => {

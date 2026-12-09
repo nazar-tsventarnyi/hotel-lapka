@@ -1,0 +1,302 @@
+{
+  "meta": {
+    "updated": "2026-12-09",
+    "currency": "₴",
+    "note": "Демонстраційні дані навчального проєкту. Назви партнерів, адреси й ціни партнерів вигадані."
+  },
+  "rates": {
+    "cat": 250,
+    "dog": 350,
+    "comfort": 100,
+    "photo": 50,
+    "play": 80
+  },
+  "sizes": {
+    "cat": [
+      { "id": "small", "label": "Малий", "hint": "до 4 кг" },
+      { "id": "medium", "label": "Середній", "hint": "4–6 кг" },
+      { "id": "large", "label": "Великий", "hint": "понад 6 кг" }
+    ],
+    "dog": [
+      { "id": "small", "label": "Малий", "hint": "до 10 кг" },
+      { "id": "medium", "label": "Середній", "hint": "10–25 кг" },
+      { "id": "large", "label": "Великий", "hint": "понад 25 кг" }
+    ]
+  },
+  "walks": {
+    "small": "2 прогулянки по 20 хв",
+    "medium": "2 прогулянки по 30 хв",
+    "large": "3 прогулянки по 30 хв"
+  },
+  "services": [
+    {
+      "id": "basic",
+      "title": "Базове проживання",
+      "description": "Індивідуальне місце, щоденний догляд і годування звичним кормом власника.",
+      "species": ["cat", "dog"],
+      "sizes": ["small", "medium", "large"],
+      "price": "rate",
+      "unit": "доба",
+      "provider": "hotel",
+      "needs": []
+    },
+    {
+      "id": "walks",
+      "title": "Прогулянки за розпорядком",
+      "description": "Кількість і тривалість прогулянок залежить від розміру собаки.",
+      "species": ["dog"],
+      "sizes": ["small", "medium", "large"],
+      "price": 0,
+      "unit": "входить у тариф",
+      "provider": "hotel",
+      "needs": []
+    },
+    {
+      "id": "comfort",
+      "title": "Тариф «Комфорт»",
+      "description": "Індивідуальна гра щодня та спокійне знайомство з розпорядком — для тварин, яким потрібно більше уваги.",
+      "species": ["cat", "dog"],
+      "sizes": ["small", "medium", "large"],
+      "price": 100,
+      "unit": "доба",
+      "provider": "hotel",
+      "needs": ["anxious", "senior"],
+      "calc": { "plan": "comfort" }
+    },
+    {
+      "id": "play",
+      "title": "Індивідуальна гра",
+      "description": "Окремий час для гри в базовому тарифі. У «Комфорті» вже входить.",
+      "species": ["cat", "dog"],
+      "sizes": ["small", "medium", "large"],
+      "price": 80,
+      "unit": "доба",
+      "provider": "hotel",
+      "needs": ["active"],
+      "calc": { "play": 1 }
+    },
+    {
+      "id": "photo",
+      "title": "Фотооновлення",
+      "description": "Щоденні фото улюбленця для власника.",
+      "species": ["cat", "dog"],
+      "sizes": ["small", "medium", "large"],
+      "price": 50,
+      "unit": "доба",
+      "provider": "hotel",
+      "needs": ["photo"],
+      "calc": { "photo": 1 }
+    },
+    {
+      "id": "meds",
+      "title": "Прийом ліків за призначенням",
+      "description": "Даємо препарати за схемою ветеринара. Потрібне попереднє погодження до заїзду.",
+      "species": ["cat", "dog"],
+      "sizes": ["small", "medium", "large"],
+      "price": 0,
+      "unit": "за погодженням",
+      "provider": "hotel",
+      "needs": ["meds", "senior"]
+    },
+    {
+      "id": "grooming",
+      "title": "Грумінг перед виїздом",
+      "description": "Купання, вичісування та стрижка кігтів у салоні-партнері поруч.",
+      "species": ["cat", "dog"],
+      "sizes": ["small", "medium", "large"],
+      "price": "partner",
+      "unit": "разово",
+      "provider": "partner",
+      "partnerType": "grooming",
+      "needs": ["grooming"]
+    },
+    {
+      "id": "vet-check",
+      "title": "Огляд ветеринара",
+      "description": "Плановий огляд або консультація в клініці-партнері до чи після перебування.",
+      "species": ["cat", "dog"],
+      "sizes": ["small", "medium", "large"],
+      "price": "partner",
+      "unit": "разово",
+      "provider": "partner",
+      "partnerType": "vet",
+      "needs": ["meds", "senior"]
+    },
+    {
+      "id": "training",
+      "title": "Заняття з кінологом",
+      "description": "Короткий курс слухняності, поки собака гостює в «Лапці».",
+      "species": ["dog"],
+      "sizes": ["small", "medium", "large"],
+      "price": "partner",
+      "unit": "заняття",
+      "provider": "partner",
+      "partnerType": "training",
+      "needs": ["active"]
+    }
+  ],
+  "types": {
+    "vet": "Ветклініка",
+    "grooming": "Грумінг",
+    "petshop": "Зоомагазин",
+    "training": "Кінолог"
+  },
+  "partners": [
+    {
+      "id": "p01",
+      "name": "Ветклініка «Добрий Хвіст»",
+      "type": "vet",
+      "district": "Франківський",
+      "street": "вул. Наукова",
+      "hours": "Цілодобово",
+      "is24": true,
+      "species": ["cat", "dog"],
+      "distanceKm": 1.2,
+      "tags": ["терапія", "вакцинація", "УЗД", "стаціонар"],
+      "prices": { "small": 450, "medium": 450, "large": 450 }
+    },
+    {
+      "id": "p02",
+      "name": "Котячий лікар",
+      "type": "vet",
+      "district": "Галицький",
+      "street": "вул. Личаківська",
+      "hours": "09:00–20:00",
+      "is24": false,
+      "species": ["cat"],
+      "distanceKm": 3.4,
+      "tags": ["лише коти", "стоматологія", "аналізи"],
+      "prices": { "small": 400, "medium": 400, "large": 400 }
+    },
+    {
+      "id": "p03",
+      "name": "Вет Центр «Сихів»",
+      "type": "vet",
+      "district": "Сихівський",
+      "street": "просп. Червоної Калини",
+      "hours": "Цілодобово",
+      "is24": true,
+      "species": ["cat", "dog"],
+      "distanceKm": 6.8,
+      "tags": ["хірургія", "рентген", "стаціонар"],
+      "prices": { "small": 500, "medium": 500, "large": 550 }
+    },
+    {
+      "id": "p04",
+      "name": "Лапа допомоги",
+      "type": "vet",
+      "district": "Шевченківський",
+      "street": "вул. Хмельницького",
+      "hours": "08:00–22:00",
+      "is24": false,
+      "species": ["cat", "dog"],
+      "distanceKm": 4.1,
+      "tags": ["терапія", "дерматологія", "чипування"],
+      "prices": { "small": 380, "medium": 380, "large": 420 }
+    },
+    {
+      "id": "p05",
+      "name": "Грумінг-студія «Пухнастик»",
+      "type": "grooming",
+      "district": "Франківський",
+      "street": "вул. Стрийська",
+      "hours": "10:00–19:00",
+      "is24": false,
+      "species": ["cat", "dog"],
+      "distanceKm": 1.8,
+      "tags": ["купання", "стрижка", "кігті", "експрес-линька"],
+      "prices": { "small": 600, "medium": 850, "large": 1200 }
+    },
+    {
+      "id": "p06",
+      "name": "Салон «Чиста Шерсть»",
+      "type": "grooming",
+      "district": "Залізничний",
+      "street": "вул. Городоцька",
+      "hours": "09:00–18:00",
+      "is24": false,
+      "species": ["dog"],
+      "distanceKm": 5.2,
+      "tags": ["лише собаки", "тримінг", "стрижка", "SPA"],
+      "prices": { "small": 550, "medium": 800, "large": 1100 }
+    },
+    {
+      "id": "p07",
+      "name": "Котогрум",
+      "type": "grooming",
+      "district": "Личаківський",
+      "street": "вул. Мечникова",
+      "hours": "11:00–19:00",
+      "is24": false,
+      "species": ["cat"],
+      "distanceKm": 3.9,
+      "tags": ["лише коти", "без седації", "вичісування"],
+      "prices": { "small": 700, "medium": 800, "large": 950 }
+    },
+    {
+      "id": "p08",
+      "name": "Зоомаркет «Миска»",
+      "type": "petshop",
+      "district": "Франківський",
+      "street": "вул. Княгині Ольги",
+      "hours": "08:00–22:00",
+      "is24": false,
+      "species": ["cat", "dog"],
+      "distanceKm": 0.9,
+      "tags": ["корм", "наповнювач", "доставка"],
+      "prices": null
+    },
+    {
+      "id": "p09",
+      "name": "Зоотовари 24/7",
+      "type": "petshop",
+      "district": "Шевченківський",
+      "street": "вул. Варшавська",
+      "hours": "Цілодобово",
+      "is24": true,
+      "species": ["cat", "dog"],
+      "distanceKm": 5.6,
+      "tags": ["корм", "аптечка", "іграшки"],
+      "prices": null
+    },
+    {
+      "id": "p10",
+      "name": "Кінологічний клуб «Поряд»",
+      "type": "training",
+      "district": "Сихівський",
+      "street": "вул. Зубрівська",
+      "hours": "08:00–20:00",
+      "is24": false,
+      "species": ["dog"],
+      "distanceKm": 7.3,
+      "tags": ["слухняність", "соціалізація", "цуценята"],
+      "prices": { "small": 500, "medium": 550, "large": 600 }
+    },
+    {
+      "id": "p11",
+      "name": "Школа собак «Добрий старт»",
+      "type": "training",
+      "district": "Галицький",
+      "street": "вул. Підвальна",
+      "hours": "09:00–19:00",
+      "is24": false,
+      "species": ["dog"],
+      "distanceKm": 2.7,
+      "tags": ["індивідуальні заняття", "корекція поведінки"],
+      "prices": { "small": 650, "medium": 650, "large": 700 }
+    },
+    {
+      "id": "p12",
+      "name": "Зоокрамниця «Котик і Пес»",
+      "type": "petshop",
+      "district": "Личаківський",
+      "street": "вул. Пекарська",
+      "hours": "09:00–21:00",
+      "is24": false,
+      "species": ["cat", "dog"],
+      "distanceKm": 3.1,
+      "tags": ["натуральний корм", "лежанки", "переноски"],
+      "prices": null
+    }
+  ]
+}

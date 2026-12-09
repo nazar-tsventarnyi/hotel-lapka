@@ -1,0 +1,52 @@
+/*
+ * Самостійна робота: сторінка «Лапки поруч» (підбір послуг і каталог партнерів).
+ * Збірка: npm run css  →  assets/css/selfwork.css  →  assets/css/site.css
+ *
+ * Tailwind генерує лише ті класи, яких ще немає в style.css і lab*.css:
+ * перелік готує scripts/tw-candidates.mjs у файл tailwind/candidates.txt.
+ */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+@source "./candidates.txt";
+
+/*
+ * Варіант dark: прив'язано до атрибута data-theme="dark", який ставить theme.js
+ * (перемикач теми, вибір зберігається в localStorage). Токени кольорів чорної
+ * теми задано в lab13.css; dark: використовується для точкових відмінностей.
+ */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme {
+  --font-sans: "Roboto", Arial, sans-serif;
+  --font-display: "PT Serif", Georgia, serif;
+  --color-brand: #49664e;
+  --color-brand-hover: #3d5842;
+  --color-brand-pressed: #304735;
+  --color-ink: #3f352e;
+  --color-muted: #6b6057;
+  --color-paper: #fff8f0;
+  --color-sand: #e8d8c5;
+  --color-moss: #ecf1e9;
+  --color-line: #ded5ca;
+  --color-input: #85786c;
+  --color-danger: #9d3f32;
+  --radius-card: 1.5rem;
+  --radius-field: 0.75rem;
+  --container-shell: 80rem;
+}
+
+/* Скелетон карток під час завантаження data.json. */
+@keyframes lapka-pulse {
+  50% {
+    opacity: 0.45;
+  }
+}
+.skeleton {
+  animation: lapka-pulse 1.4s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .skeleton {
+    animation: none;
+  }
+}

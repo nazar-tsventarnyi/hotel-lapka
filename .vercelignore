@@ -4,3 +4,7 @@ docs
 README.md
 DEPLOYMENT.md
 netlify.toml
+tailwind
+package.json
+package-lock.json
+node_modules

@@ -80,6 +80,8 @@
     let visible = false;
 
     readOwn().slice().reverse().forEach((review) => track.prepend(buildCard(review)));
+    // Після додавання власних відгуків карусель починає з першої картки, а не зсувається на одну.
+    track.scrollLeft = 0;
     const cards = () => Array.from(track.children);
     const perView = () => {
       const first = cards()[0];
