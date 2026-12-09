@@ -244,7 +244,6 @@
 @media (prefers-reduced-motion: no-preference) {
   .reveal { opacity: 0; translate: 0 28px; transition: opacity 0.7s ease, translate 0.7s cubic-bezier(0.22, 1, 0.36, 1); transition-delay: var(--reveal-delay, 0s); }
   .reveal.is-visible { opacity: 1; translate: 0 0; }
-  .card-fx.reveal { transition: opacity 0.7s ease var(--reveal-delay, 0s), translate 0.7s cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0s), transform 0.25s ease-out, box-shadow 0.3s ease, border-color 0.3s ease; }
   .reveal-delay-1 { transition-delay: 0.12s; }
   .reveal-delay-2 { transition-delay: 0.24s; }
   .review-card.is-new { animation: review-pop 0.6s cubic-bezier(0.34, 1.56, 0.64, 1); }
@@ -305,91 +304,24 @@
 .privacy-toc { margin-bottom: 2rem; }
 @media (min-width: 64rem) { .lg\:items-start { align-items: flex-start; } }
 
-/* ---------- Інтерактивні картки (навіть ті, що не є посиланнями) ----------
-   theme/lab13.js додає .card-fx інформаційним карткам і оновлює --mx/--my/--rx/--ry за курсором. */
-.card-fx {
-  position: relative;
-  isolation: isolate;
-  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(var(--lift, 0px));
-  transition: transform 0.25s ease-out, box-shadow 0.3s ease, border-color 0.3s ease;
-  will-change: transform;
+/* ---------- Hover для всіх карток ---------- */
+.rounded-card,
+.review-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
-.card-fx::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  border-radius: inherit;
-  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), color-mix(in oklab, var(--color-brand) 16%, transparent), transparent 60%);
-  opacity: 0;
-  transition: opacity 0.35s ease;
-  pointer-events: none;
-}
-.card-fx:hover,
-.card-fx.is-active {
-  --lift: -6px;
+.rounded-card:hover,
+.review-card:hover {
+  transform: translateY(-4px);
   border-color: color-mix(in oklab, var(--color-brand) 55%, var(--color-line));
-  box-shadow: 0 22px 48px #3f352e26;
+  box-shadow: 0 20px 44px #3f352e26;
 }
-:root[data-theme="dark"] .card-fx:hover,
-:root[data-theme="dark"] .card-fx.is-active { box-shadow: 0 22px 48px #000000b3, 0 0 0 1px #8fd19e22; }
-.card-fx:hover::after,
-.card-fx.is-active::after { opacity: 1; }
-
-/* іконка підстрибує й погойдується */
-.card-fx img[src*="assets/icons/"],
-.card-fx .review-avatar {
-  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+:root[data-theme="dark"] .rounded-card:hover,
+:root[data-theme="dark"] .review-card:hover {
+  box-shadow: 0 20px 44px #000000b3, 0 0 0 1px #8fd19e33;
 }
-.card-fx:hover img[src*="assets/icons/"],
-.card-fx.is-active img[src*="assets/icons/"] {
-  transform: translateY(-4px) scale(1.12) rotate(-6deg);
-  box-shadow: 0 10px 20px #3f352e22;
-  border-radius: 0.875rem;
-}
-.card-fx:hover .review-avatar,
-.card-fx.is-active .review-avatar { transform: scale(1.12) rotate(-8deg); }
-
-/* заголовок отримує підкреслення, що «виростає» */
-.card-fx :is(h2, h3):first-of-type {
-  background-image: linear-gradient(var(--color-brand), var(--color-brand));
-  background-repeat: no-repeat;
-  background-position: 0 100%;
-  background-size: 0% 2px;
-  transition: background-size 0.4s ease, color 0.3s ease;
-  width: fit-content;
-}
-.card-fx:hover :is(h2, h3):first-of-type,
-.card-fx.is-active :is(h2, h3):first-of-type { background-size: 100% 2px; color: var(--color-brand); }
-
-/* хвиля від дотику/кліку (шар обрізає її по формі картки) */
-.card-fx-layer { position: absolute; inset: 0; z-index: -1; overflow: hidden; border-radius: inherit; pointer-events: none; }
-.card-ripple {
-  position: absolute;
-  width: 12px;
-  height: 12px;
-  margin: -6px 0 0 -6px;
-  border-radius: 9999px;
-  background: color-mix(in oklab, var(--color-brand) 30%, transparent);
-  pointer-events: none;
-  animation: card-ripple 0.7s ease-out forwards;
-}
-@keyframes card-ripple { to { transform: scale(60); opacity: 0; } }
-
-/* зірки у відгуку по черзі «спалахують» */
-@media (prefers-reduced-motion: no-preference) {
-  .card-fx:hover .review-stars svg:not(.is-off),
-  .card-fx.is-active .review-stars svg:not(.is-off) { animation: star-pop 0.5s ease both; }
-  .card-fx .review-stars svg:nth-child(2) { animation-delay: 0.06s; }
-  .card-fx .review-stars svg:nth-child(3) { animation-delay: 0.12s; }
-  .card-fx .review-stars svg:nth-child(4) { animation-delay: 0.18s; }
-  .card-fx .review-stars svg:nth-child(5) { animation-delay: 0.24s; }
-  .card-fx:hover img[src*="assets/icons/"] { animation: icon-wiggle 0.9s ease 0.15s; }
-}
-@keyframes star-pop { 40% { transform: scale(1.4) rotate(12deg); } }
-@keyframes icon-wiggle { 25% { rotate: 6deg; } 50% { rotate: -5deg; } 75% { rotate: 3deg; } }
-
+/* форми, відео й карта не підстрибують, щоб не заважати вводу */
+.rounded-card:has(input, select, textarea, iframe, video):hover { transform: none; }
+.reveal.rounded-card { transition: opacity 0.7s ease, translate 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease; }
 @media (prefers-reduced-motion: reduce) {
-  .card-fx, .card-fx img, .card-fx .review-avatar { transform: none !important; transition: border-color 0.2s, box-shadow 0.2s; }
-  .card-ripple { display: none; }
+  .rounded-card, .review-card { transition: none; }
 }
