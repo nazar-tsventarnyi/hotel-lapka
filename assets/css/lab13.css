@@ -1,0 +1,308 @@
+/* ЛР 13: чорна тема з перемикачем, карусель відгуків, анімоване відео, сторінка конфіденційності.
+   Правила без @layer, тому вони мають пріоритет над утилітами Tailwind зі style.css. */
+
+/* ---------- Кнопка перемикання теми ---------- */
+.header-actions {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.5rem;
+}
+.theme-toggle {
+  position: relative;
+  display: inline-flex;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid var(--color-input);
+  border-radius: 9999px;
+  background: transparent;
+  color: var(--color-ink);
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+.theme-toggle:hover { background-color: color-mix(in oklab, var(--color-sand) 60%, transparent); }
+.theme-toggle:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; }
+.theme-toggle svg {
+  position: absolute;
+  width: 1.3rem;
+  height: 1.3rem;
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.25s;
+}
+.theme-toggle .theme-icon-sun { transform: rotate(-90deg) scale(0.4); opacity: 0; }
+.theme-toggle .theme-icon-moon { transform: rotate(0) scale(1); opacity: 1; }
+:root[data-theme="dark"] .theme-toggle .theme-icon-sun { transform: rotate(0) scale(1); opacity: 1; }
+:root[data-theme="dark"] .theme-toggle .theme-icon-moon { transform: rotate(90deg) scale(0.4); opacity: 0; }
+
+/* Плавна зміна кольорів лише в момент перемикання (клас ставить theme.js) */
+:root.theme-switching *,
+:root.theme-switching *::before,
+:root.theme-switching *::after {
+  transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease, fill 0.35s ease !important;
+}
+
+/* ---------- Чорна тема ---------- */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-paper: #000000;
+  --color-ink: #f2ede6;
+  --color-muted: #a8a097;
+  --color-sand: #2a2a2a;
+  --color-moss: #0b0d0b;
+  --color-line: #262626;
+  --color-input: #5f5f5f;
+  --color-brand: #8fd19e;
+  --color-brand-hover: #b2e3bc;
+  --color-brand-pressed: #7cc18c;
+  --color-danger: #ff8f80;
+  --surface: #111111;
+}
+:root[data-theme="dark"] body { background-color: #000; }
+:root[data-theme="dark"] ::selection { background: #3f7a4d; color: #fff; }
+
+/* картки, поля та кнопки на білому тлі */
+:root[data-theme="dark"] .bg-white { background-color: var(--surface); }
+:root[data-theme="dark"] .bg-white\/90 { background-color: rgb(17 17 17 / 0.9); }
+:root[data-theme="dark"] .text-white,
+:root[data-theme="dark"] .hover\:text-white:hover { color: #ffffff; }
+
+/* зелені кнопки: темніше тло, щоб білий текст лишався контрастним */
+:root[data-theme="dark"] .bg-brand { background-color: #3f7a4d; }
+:root[data-theme="dark"] .hover\:bg-brand-hover:hover { background-color: #4a8c5a; }
+:root[data-theme="dark"] .active\:bg-brand-pressed:active { background-color: #356a42; }
+:root[data-theme="dark"] .accent-brand { accent-color: #5fa86f; }
+
+/* підвал: світлий текст на чорному */
+:root[data-theme="dark"] .bg-ink { background-color: #0a0a0a; border-top: 1px solid #1f1f1f; }
+:root[data-theme="dark"] .text-paper { color: #f2ede6; }
+:root[data-theme="dark"] .text-sand { color: #b8b0a6; }
+:root[data-theme="dark"] .border-sand\/35 { border-color: #2a2a2a; }
+:root[data-theme="dark"] footer :where(a, button):focus-visible { outline-color: #f2ede6; }
+
+/* стани форм */
+:root[data-theme="dark"] .text-red-700 { color: #ff8f80; }
+:root[data-theme="dark"] .text-green-700 { color: #7fd18f; }
+
+/* тіні майже не видно на чорному, тому підсилюємо межі */
+:root[data-theme="dark"] .shadow-card { --tw-shadow: 0 12px 36px #00000080; }
+
+/* фото у героблоці: затемнення зліва під текст */
+:root[data-theme="dark"] .hero-wash {
+  background: linear-gradient(90deg, #000 0% 28%, #000000e6 40%, #00000099 55%, #0000 76%);
+}
+:root[data-theme="dark"] main img:not([src*="assets/icons/"]) { filter: brightness(0.88); }
+
+/* іконки з темним контуром отримують світлу підкладку */
+:root[data-theme="dark"] img[src*="assets/icons/"] {
+  background-color: #f3ece2;
+  border-radius: 0.875rem;
+}
+
+/* карта Google у темних тонах */
+:root[data-theme="dark"] iframe[src*="maps.google"] { filter: invert(0.9) hue-rotate(180deg) brightness(0.95); }
+
+/* Swiper, Fancybox та галерея */
+:root[data-theme="dark"] .gallery-swiper { --swiper-theme-color: #8fd19e; }
+:root[data-theme="dark"] .swiper-pagination-bullet { background: #8a8a8a; }
+
+/* ---------- Відгуки ---------- */
+.reviews-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  background-color: color-mix(in oklab, var(--color-sand) 55%, transparent);
+  padding: 0.35rem 0.85rem;
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+.reviews-carousel { position: relative; }
+.reviews-track {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding: 6px 12px 36px;
+  margin: -6px -12px -18px;
+}
+.reviews-track::-webkit-scrollbar { display: none; }
+.reviews-track:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 4px; border-radius: 1.5rem; }
+.review-card {
+  position: relative;
+  display: flex;
+  flex: 0 0 100%;
+  flex-direction: column;
+  gap: 1rem;
+  scroll-snap-align: start;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-card);
+  background-color: #fff;
+  padding: 1.5rem;
+  box-shadow: 0 12px 36px #3f352e0f;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+:root[data-theme="dark"] .review-card { background-color: var(--surface); box-shadow: none; }
+.review-card:hover { transform: translateY(-4px); box-shadow: 0 18px 44px #3f352e21; border-color: color-mix(in oklab, var(--color-brand) 45%, var(--color-line)); }
+:root[data-theme="dark"] .review-card:hover { box-shadow: 0 18px 44px #00000099; }
+.review-card::before {
+  content: "\201C";
+  position: absolute;
+  top: 0.4rem;
+  right: 1.25rem;
+  font-family: var(--font-display);
+  font-size: 5rem;
+  line-height: 1;
+  color: color-mix(in oklab, var(--color-brand) 30%, transparent);
+  pointer-events: none;
+}
+.review-card.is-own { border-style: dashed; border-color: var(--color-brand); }
+@media (min-width: 640px) { .review-card { flex-basis: calc((100% - 20px) / 2); } }
+@media (min-width: 1024px) { .review-card { flex-basis: calc((100% - 40px) / 3); } }
+.reviews-list { display: grid; gap: 20px; }
+.reviews-list .review-card { flex-basis: auto; }
+@media (min-width: 640px) { .reviews-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .reviews-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+.review-stars { display: flex; gap: 2px; color: #e0a43b; }
+.review-stars svg { width: 1.15rem; height: 1.15rem; }
+.review-stars .is-off { color: var(--color-line); }
+:root[data-theme="dark"] .review-stars .is-off,
+:root[data-theme="dark"] .rating-input label { color: #4a4a4a; }
+:root[data-theme="dark"] .rating-input label:hover,
+:root[data-theme="dark"] .rating-input label:hover ~ label,
+:root[data-theme="dark"] .rating-input input:checked ~ label { color: #e0a43b; }
+.review-text { flex: 1; line-height: 1.625; color: var(--color-ink); }
+.review-meta { display: flex; align-items: center; gap: 0.75rem; }
+.review-avatar {
+  display: inline-flex;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background-color: var(--color-moss);
+  color: var(--color-brand);
+  font-weight: 700;
+  border: 1px solid var(--color-line);
+}
+.review-name { font-weight: 600; line-height: 1.25; }
+.review-pet { font-size: 0.85rem; color: var(--color-muted); }
+.review-tag {
+  align-self: flex-start;
+  border-radius: 9999px;
+  background-color: var(--color-moss);
+  padding: 0.2rem 0.7rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-brand);
+}
+
+.reviews-controls { margin-top: 1.25rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.reviews-dots { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem; }
+.reviews-dots button {
+  display: inline-flex;
+  width: 1.75rem;
+  height: 1.75rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  cursor: pointer;
+  background: transparent;
+}
+.reviews-dots button::after {
+  content: "";
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 9999px;
+  background-color: var(--color-input);
+  opacity: 0.5;
+  transition: width 0.3s ease, background-color 0.3s ease, opacity 0.3s ease;
+}
+.reviews-dots button[aria-current="true"]::after { width: 1.4rem; background-color: var(--color-brand); opacity: 1; }
+@media (max-width: 639px) { .reviews-dots button { width: 1.15rem; } }
+.reviews-dots button:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 1px; }
+.reviews-progress { height: 3px; margin-top: 0.75rem; overflow: hidden; border-radius: 9999px; background-color: var(--color-line); }
+.reviews-progress span { display: block; height: 100%; width: 0; background-color: var(--color-brand); }
+.reviews-progress.is-running span { animation: reviews-progress var(--reviews-delay, 5s) linear forwards; }
+@keyframes reviews-progress { to { width: 100%; } }
+
+/* рейтинг у формі */
+.rating-input { display: inline-flex; flex-direction: row-reverse; gap: 0.25rem; }
+.rating-input input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.rating-input label { cursor: pointer; color: var(--color-line); transition: color 0.15s, transform 0.15s; }
+.rating-input label svg { width: 2rem; height: 2rem; }
+.rating-input label:hover,
+.rating-input label:hover ~ label,
+.rating-input input:checked ~ label { color: #e0a43b; }
+.rating-input label:hover { transform: scale(1.15); }
+.rating-input input:focus-visible + label { outline: 2px solid var(--color-brand); outline-offset: 2px; border-radius: 0.375rem; }
+
+/* ---------- Анімована поява блоків ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1); }
+  .reveal.is-visible { opacity: 1; transform: none; }
+  .reveal-delay-1 { transition-delay: 0.12s; }
+  .reveal-delay-2 { transition-delay: 0.24s; }
+  .review-card.is-new { animation: review-pop 0.6s cubic-bezier(0.34, 1.56, 0.64, 1); }
+}
+@keyframes review-pop { from { opacity: 0; transform: scale(0.9) translateY(20px); } }
+
+/* ---------- Відео ---------- */
+.film-frame { position: relative; overflow: hidden; border-radius: var(--radius-field); background-color: #000; }
+.film-frame video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.film-badge {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border-radius: 9999px;
+  background-color: rgb(0 0 0 / 0.6);
+  padding: 0.3rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #fff;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+.film-frame.is-playing .film-badge { opacity: 0; }
+.film-badge i { width: 0.5rem; height: 0.5rem; border-radius: 9999px; background-color: #8fd19e; }
+@media (prefers-reduced-motion: no-preference) { .film-badge i { animation: film-pulse 1.4s ease-in-out infinite; } }
+@keyframes film-pulse { 50% { opacity: 0.3; transform: scale(0.7); } }
+
+/* ---------- Сторінка конфіденційності ---------- */
+.prose-lapka { max-width: 48rem; }
+.prose-lapka h2 { margin-top: 2.25rem; font-size: 1.5rem; line-height: 1.25; }
+.prose-lapka h2:first-child { margin-top: 0; }
+.prose-lapka p, .prose-lapka li { margin-top: 0.75rem; line-height: 1.7; color: var(--color-muted); }
+.prose-lapka ul { margin-top: 0.75rem; padding-left: 1.25rem; list-style: disc; }
+.prose-lapka li { margin-top: 0.4rem; }
+.prose-lapka strong { color: var(--color-ink); }
+.prose-lapka a { font-weight: 600; color: var(--color-brand); text-decoration: underline; text-underline-offset: 4px; }
+.privacy-toc { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.privacy-toc a {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  border: 1px solid var(--color-line);
+  border-radius: 9999px;
+  padding: 0.4rem 1rem;
+  font-size: 0.875rem;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+.privacy-toc a:hover { background-color: var(--color-moss); border-color: var(--color-brand); }
+.footer-legal { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1.5rem; }
+.footer-legal a { display: inline-flex; min-height: 2.75rem; align-items: center; text-underline-offset: 4px; }
+.footer-legal a:hover { color: #fff; text-decoration: underline; }
+
+/* ---------- Утиліти, яких немає в зібраному Tailwind ---------- */
+.aspect-\[3\/2\] { aspect-ratio: 3 / 2; }
+.privacy-toc { margin-bottom: 2rem; }
+@media (min-width: 64rem) { .lg\:items-start { align-items: flex-start; } }
