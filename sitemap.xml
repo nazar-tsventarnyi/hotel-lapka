@@ -2,52 +2,57 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://hotel-lapka-rust.vercel.app/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://hotel-lapka-rust.vercel.app/services.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://hotel-lapka-rust.vercel.app/service-cats.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://hotel-lapka-rust.vercel.app/service-dogs.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://hotel-lapka-rust.vercel.app/conditions.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://hotel-lapka-rust.vercel.app/calculator.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://hotel-lapka-rust.vercel.app/application.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://hotel-lapka-rust.vercel.app/reviews.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://hotel-lapka-rust.vercel.app/gallery.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://hotel-lapka-rust.vercel.app/contacts.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hotel-lapka-rust.vercel.app/nearby.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>

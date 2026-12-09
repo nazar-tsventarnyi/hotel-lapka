@@ -32,6 +32,28 @@ for (const page of pages) {
 
 JSON.parse(readFileSync("vercel.json", "utf8"));
 
+// Дані для fetch: валідний JSON і обов'язкові поля в кожного партнера.
+const data = JSON.parse(readFileSync("assets/data/data.json", "utf8"));
+for (const key of ["rates", "sizes", "services", "types", "partners"]) {
+  if (!(key in data)) errors.push(`data.json: немає розділу ${key}`);
+}
+const ids = new Set();
+for (const partner of data.partners || []) {
+  if (ids.has(partner.id)) errors.push(`data.json: повторюється id ${partner.id}`);
+  ids.add(partner.id);
+  if (!partner.name || !(partner.type in (data.types || {})) || !Array.isArray(partner.species)) {
+    errors.push(`data.json: некоректний запис партнера ${partner.id}`);
+  }
+}
+
+// Кожна сторінка підключає перемикач теми в <head> і має Open Graph.
+for (const page of pages) {
+  const html = readFileSync(page, "utf8");
+  const head = html.slice(0, html.indexOf("</head>"));
+  if (!head.includes("assets/js/theme.js")) errors.push(`${page}: немає theme.js у <head>`);
+  if (!head.includes('property="og:image"')) errors.push(`${page}: немає og:image`);
+}
+
 if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);

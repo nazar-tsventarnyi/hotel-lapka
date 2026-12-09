@@ -6,43 +6,53 @@
     <meta name="description" content="Готель «Лапка» для котів і собак: умови проживання, прозорі тарифи, калькулятор вартості та заявка на перебування у Львові.">
     <title>Готель Лапка — турбота про котів і собак у Львові</title>
     <link rel="canonical" href="https://hotel-lapka-rust.vercel.app/">
-    <link rel="icon" href="assets/icons/brand.webp" type="image/webp">
-    <meta name="theme-color" content="#49664E">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="uk_UA">
     <meta property="og:site_name" content="Готель Лапка">
     <meta property="og:title" content="Готель Лапка — турбота про котів і собак у Львові">
-    <meta property="og:description" content="Умови проживання, прозорі тарифи, калькулятор вартості та заявка на перебування кота або собаки.">
+    <meta property="og:description" content="Готель «Лапка» для котів і собак: умови проживання, прозорі тарифи, калькулятор вартості та заявка на перебування у Львові.">
     <meta property="og:url" content="https://hotel-lapka-rust.vercel.app/">
-    <meta property="og:image" content="https://hotel-lapka-rust.vercel.app/assets/images/lapka-interior-1280.webp">
-    <meta property="og:image:width" content="1280">
-    <meta property="og:image:height" content="720">
-    <meta property="og:image:alt" content="Кіт і собака відпочивають у лежанках у світлій кімнаті">
+    <meta property="og:image" content="https://hotel-lapka-rust.vercel.app/assets/images/og-lapka.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Готель Лапка: золотистий ретривер і кіт відпочивають у лежанках у світлій кімнаті">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Готель Лапка — турбота про котів і собак у Львові">
+    <meta name="twitter:description" content="Готель «Лапка» для котів і собак: умови проживання, прозорі тарифи, калькулятор вартості та заявка на перебування у Львові.">
+    <meta name="twitter:image" content="https://hotel-lapka-rust.vercel.app/assets/images/og-lapka.jpg">
+    <link rel="icon" href="assets/icons/brand.webp" type="image/webp">
+    <meta name="theme-color" content="#49664E">
     <link rel="stylesheet" href="assets/css/site.css">
+    <script src="assets/js/theme.js"></script>
   </head>
   <body class="flex min-h-dvh flex-col bg-paper font-sans text-ink">
-    <a href="#main-content" class="sr-only z-50 rounded-card bg-white px-4 py-2 text-brand focus-visible:not-sr-only focus-visible:fixed focus-visible:top-2 focus-visible:left-2">Перейти до вмісту</a>
+    <a href="#main-content" class="sr-only z-50 rounded-card bg-white px-4 py-2 text-brand focus-visible:not-sr-only focus-visible:fixed focus-visible:top-2 focus-visible:left-2 dark:bg-surface">Перейти до вмісту</a>
     <header class="sticky top-0 z-30 border-b border-line bg-paper">
-      <div class="mx-auto flex min-h-19 w-full max-w-shell items-center justify-between gap-5 px-5 sm:px-8 lg:min-h-23">
+      <div class="mx-auto flex min-h-19 w-full max-w-shell items-center justify-between gap-3 px-5 sm:gap-5 sm:px-8 lg:min-h-23">
         <a href="index.html" class="flex shrink-0 items-center gap-2.5 rounded-sm" aria-current="page">
-          <img src="assets/icons/brand-112.webp" alt="" width="112" height="85" class="h-10 w-12 object-contain lg:h-12 lg:w-14">
+          <img src="assets/icons/brand-112.webp" alt="" width="112" height="85" class="h-10 w-12 object-contain lg:h-12 lg:w-14 dark:invert dark:hue-rotate-180">
           <span class="text-base leading-tight font-bold sm:text-lg">
             Готель Лапка
-            <small class="mt-1 block text-xs font-normal text-muted">Турбота, коли ви далеко</small>
+            <small class="mt-1 block text-xs font-normal text-muted max-[22.5rem]:hidden">Турбота, коли ви далеко</small>
           </span>
         </a>
         <nav id="site-menu" aria-label="Головна навігація" class="absolute inset-x-0 top-full hidden max-h-[calc(100dvh-4.75rem)] overflow-y-auto border-b border-line bg-paper px-5 py-3 shadow-card sm:px-8 lg:static lg:block lg:max-h-none lg:overflow-visible lg:border-0 lg:p-0 lg:shadow-none">
-          <ul class="flex flex-col lg:flex-row lg:items-center lg:gap-1 xl:gap-2"><li><a href="conditions.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Умови</a></li><li><a href="services.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Послуги</a></li><li><a href="calculator.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Калькулятор</a></li><li><a href="gallery.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Галерея</a></li><li><a href="reviews.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Відгуки</a></li><li><a href="contacts.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Контакти</a></li><li><a href="application.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Заявка</a></li></ul></nav>
-        <div class="hidden shrink-0 xl:block">
-          <a href="calculator.html" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed focus-visible:outline-brand">
-            Розрахувати вартість </a>
+          <ul class="flex flex-col lg:flex-row lg:items-center lg:gap-1 xl:gap-2"><li><a href="conditions.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Умови</a></li><li><a href="services.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Послуги</a></li><li><a href="calculator.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Калькулятор</a></li><li><a href="nearby.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Поруч</a></li><li><a href="gallery.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Галерея</a></li><li><a href="reviews.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Відгуки</a></li><li><a href="contacts.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Контакти</a></li><li><a href="application.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Заявка</a></li></ul></nav>
+        <div class="flex shrink-0 items-center gap-2">
+          <div class="hidden shrink-0 xl:block">
+            <a href="calculator.html" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed focus-visible:outline-brand dark:text-paper">
+              Розрахувати вартість </a>
+          </div>
+          <button type="button" class="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-full border border-input text-ink transition-colors hover:bg-sand/60" aria-label="Темна тема" aria-pressed="false" title="Увімкнути темну тему" data-theme-toggle>
+            <svg class="size-5 dark:hidden" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path stroke-linecap="round" stroke-linejoin="round" d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"></path></svg>
+            <svg class="hidden size-5 dark:block" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="4"></circle><path stroke-linecap="round" d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+          </button>
+          <button type="button" class="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-full border border-input text-ink transition-colors hover:bg-sand/60 lg:hidden" aria-label="Відкрити меню" aria-expanded="false" aria-controls="site-menu" data-menu-toggle>
+            <svg class="size-5" aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
         </div>
-        <button type="button" class="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-full border border-input text-ink transition-colors hover:bg-sand/60 lg:hidden" aria-label="Відкрити меню" aria-expanded="false" aria-controls="site-menu" data-menu-toggle>
-          <svg class="size-5" aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
-            <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"></path>
-          </svg>
-        </button>
       </div>
     </header>
     <main id="main-content" tabindex="-1" class="flex-1">
@@ -64,7 +74,7 @@
               вартість перебування вашого улюбленця.
             </p>
             <div class="mt-6 flex flex-col gap-3 sm:flex-row lg:mt-8">
-              <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed focus-visible:outline-brand w-full sm:w-auto" href="#calculator">
+              <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed focus-visible:outline-brand w-full sm:w-auto dark:text-paper" href="#calculator">
                 Розрахувати вартість </a>
               <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 motion-reduce:transition-none border-input text-ink hover:bg-sand/60 active:bg-sand focus-visible:outline-brand w-full sm:w-auto" href="#conditions">Переглянути умови</a>
             </div>
@@ -82,7 +92,7 @@
           <picture>
             <source type="image/avif" srcset="assets/images/lapka-interior-640.avif 640w, assets/images/lapka-interior-960.avif 960w, assets/images/lapka-interior-1280.avif 1280w, assets/images/lapka-interior-1672.avif 1672w" sizes="100vw">
             <source type="image/webp" srcset="assets/images/lapka-interior-640.webp 640w, assets/images/lapka-interior-960.webp 960w, assets/images/lapka-interior-1280.webp 1280w, assets/images/lapka-interior.webp 1672w" sizes="100vw">
-            <img src="assets/images/lapka-interior-960.webp" alt="Кіт і собака відпочивають у лежанках у світлій кімнаті" width="1672" height="941" fetchpriority="high" class="h-64 w-full object-cover object-center sm:h-80 lg:h-full">
+            <img src="assets/images/lapka-interior-960.webp" alt="Кіт і собака відпочивають у лежанках у світлій кімнаті" width="1672" height="941" fetchpriority="high" class="h-64 w-full object-cover object-center sm:h-80 lg:h-full dark:brightness-90">
           </picture>
           <span class="hero-wash pointer-events-none absolute inset-0 hidden lg:block" aria-hidden="true"></span>
         </div>
@@ -91,21 +101,21 @@
       <div class="border-y border-line">
         <ul class="mx-auto grid w-full max-w-shell grid-cols-1 gap-4 px-5 py-5 sm:px-8 sm:py-6 md:grid-cols-2 lg:grid-cols-3">
           <li class="flex items-center gap-3">
-            <img class="size-13 shrink-0 object-contain" src="assets/icons/shield.webp" alt="" width="96" height="96" loading="lazy">
+            <img class="size-13 shrink-0 object-contain dark:invert dark:hue-rotate-180" src="assets/icons/shield.webp" alt="" width="96" height="96" loading="lazy">
             <div>
               <strong>Зрозуміла підготовка</strong>
               <small class="text-sm font-normal text-muted">Правила та документи до заїзду</small>
             </div>
           </li>
           <li class="flex items-center gap-3">
-            <img class="size-13 shrink-0 object-contain" src="assets/icons/calc.webp" alt="" width="96" height="96" loading="lazy">
+            <img class="size-13 shrink-0 object-contain dark:invert dark:hue-rotate-180" src="assets/icons/calc.webp" alt="" width="96" height="96" loading="lazy">
             <div>
               <strong>Прозорі тарифи</strong>
               <small class="text-sm font-normal text-muted">Розбивка кожної складової ціни</small>
             </div>
           </li>
           <li class="flex items-center gap-3">
-            <img class="size-13 shrink-0 object-contain" src="assets/icons/calendar.webp" alt="" width="96" height="96" loading="lazy">
+            <img class="size-13 shrink-0 object-contain dark:invert dark:hue-rotate-180" src="assets/icons/calendar.webp" alt="" width="96" height="96" loading="lazy">
             <div>
               <strong>Коротка заявка</strong>
               <small class="text-sm font-normal text-muted">Зручно і з комп’ютера, і з телефона</small>
@@ -122,13 +132,16 @@
                 Свій простір для кожного
               </h2>
             </div>
-            <p>
-              Оберіть формат проживання, а потім додайте потрібні опції в
-              калькуляторі.
-            </p>
+            <div>
+              <p>
+                Оберіть формат проживання, а потім додайте потрібні опції в
+                калькуляторі.
+              </p>
+              <a href="nearby.html#picker" class="mt-2 inline-flex min-h-11 items-center font-semibold text-brand underline underline-offset-4 hover:text-brand-hover">Не знаєте, що обрати? Підбір послуг →</a>
+            </div>
           </div>
           <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3" data-service-grid="">
-            <article class="flex h-full min-w-0 flex-col rounded-card border border-line bg-white p-5 shadow-card transition-shadow motion-safe:hover:shadow-raised sm:p-6">
+            <article class="flex h-full min-w-0 flex-col rounded-card border border-line bg-white p-5 shadow-card transition-shadow motion-safe:hover:shadow-raised sm:p-6 dark:bg-surface">
               <img src="assets/icons/house.webp" alt="" width="112" height="112" loading="lazy" class="size-13 shrink-0 rounded-field bg-paper object-contain p-2">
               <h3 class="mt-3 text-xl leading-tight">Для котиків</h3>
               <p class="mt-2 leading-relaxed text-muted">
@@ -160,10 +173,10 @@
                 <li>Прогулянки за розпорядком</li>
                 <li>Щоденний догляд</li>
               </ul>
-              <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed focus-visible:outline-brand" href="service-dogs.html" aria-label="Докладніше про проживання для собак">Докладніше<svg class="size-4 shrink-0" aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed focus-visible:outline-brand dark:text-paper" href="service-dogs.html" aria-label="Докладніше про проживання для собак">Докладніше<svg class="size-4 shrink-0" aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
             </article>
-            <article class="flex h-full min-w-0 flex-col rounded-card border border-line bg-white p-5 shadow-card transition-shadow motion-safe:hover:shadow-raised sm:p-6">
+            <article class="flex h-full min-w-0 flex-col rounded-card border border-line bg-white p-5 shadow-card transition-shadow motion-safe:hover:shadow-raised sm:p-6 dark:bg-surface">
               <img src="assets/icons/calendar.webp" alt="" width="112" height="112" loading="lazy" class="size-13 shrink-0 rounded-field bg-paper object-contain p-2">
               <h3 class="mt-3 text-xl leading-tight">Більше турботи</h3>
               <p class="mt-2 leading-relaxed text-muted">
@@ -189,14 +202,14 @@
       <p class="mt-4 leading-relaxed text-muted">«Лапка» — простір для котів і собак, поки власники у подорожі або зайняті справами. Перед заїздом узгоджуємо харчування, звички та потреби улюбленця.</p>
       <p class="mt-3 leading-relaxed text-muted">Спочатку перегляньте умови, оберіть формат проживання й розрахуйте вартість. Заявка допоможе підготувати інформацію для знайомства.</p>
       <a href="#conditions" class="mt-5 inline-flex min-h-11 items-center rounded-full border border-input px-5 py-2.5 text-sm font-semibold transition-colors hover:bg-sand/60">Переглянути умови</a></div>
-    <ul class="space-y-4 rounded-card border border-line bg-white p-5 md:p-7">
+    <ul class="space-y-4 rounded-card border border-line bg-white p-5 md:p-7 dark:bg-surface">
       <li><h3 class="text-lg font-semibold">Окремий простір</h3><p class="mt-1 text-muted">Різні формати проживання для котів і собак.</p></li>
       <li><h3 class="text-lg font-semibold">Зрозуміла вартість</h3><p class="mt-1 text-muted">Базовий тариф і додаткові опції видно в калькуляторі.</p></li>
       <li><h3 class="text-lg font-semibold">Знайомство до заїзду</h3><p class="mt-1 text-muted">Узгоджуємо дати та індивідуальні потреби заздалегідь.</p></li>
     </ul>
   </div></section><section class="pt-4 pb-10 md:pb-14 lg:pb-16 scroll-mt-24" id="conditions" aria-labelledby="conditions-heading">
         <div class="mx-auto grid w-full max-w-shell grid-cols-1 gap-6 px-5 sm:px-8 lg:grid-cols-2">
-          <figure class="self-center overflow-hidden rounded-card border border-line bg-white">
+          <figure class="self-center overflow-hidden rounded-card border border-line bg-white dark:bg-surface">
             <picture>
               <source type="image/avif" srcset="assets/images/lapka-interior-640.avif 640w, assets/images/lapka-interior-960.avif 960w, assets/images/lapka-interior-1280.avif 1280w, assets/images/lapka-interior-1672.avif 1672w" sizes="(min-width: 1024px) 560px, 100vw">
               <source type="image/webp" srcset="assets/images/lapka-interior-640.webp 640w, assets/images/lapka-interior-960.webp 960w, assets/images/lapka-interior-1280.webp 1280w, assets/images/lapka-interior.webp 1672w" sizes="(min-width: 1024px) 560px, 100vw">
@@ -258,10 +271,10 @@
             Комфорт).
           </p>
           <div class="grid grid-cols-1 items-start gap-5 lg:grid-cols-[1.08fr_0.92fr] lg:gap-8">
-            <div class="min-w-0 space-y-4 rounded-card border border-line bg-white p-5 shadow-card md:p-7">
+            <div class="min-w-0 space-y-4 rounded-card border border-line bg-white p-5 shadow-card md:p-7 dark:bg-surface">
               <div class="min-w-0 text-sm font-semibold">
                 <label for="calc-pet">Ваш улюбленець</label>
-                <select id="calc-pet" class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger" data-calc="pet">
+                <select id="calc-pet" class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger dark:bg-surface" data-calc="pet">
                   <option value="cat" selected>Кіт</option>
                   <option value="dog">Собака</option>
                 </select>
@@ -281,7 +294,7 @@
               </fieldset>
               <div class="min-w-0 text-sm font-semibold">
                 <label for="calc-days">Кількість діб</label>
-                <input id="calc-days" class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger" type="number" inputmode="numeric" min="1" max="60" step="1" data-calc="days" value="3" aria-describedby="days-help" aria-invalid="false">
+                <input id="calc-days" class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger dark:bg-surface" type="number" inputmode="numeric" min="1" max="60" step="1" data-calc="days" value="3" aria-describedby="days-help" aria-invalid="false">
                 <p id="days-help" class="mt-1 text-xs leading-relaxed text-muted">
                   Від 1 до 60 повних діб.
                 </p>
@@ -339,10 +352,10 @@
                   750 ₴
                 </p>
               </div>
-              <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed mt-4 focus-visible:outline-paper w-full" id="price-apply" href="#application">
+              <a class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed mt-4 focus-visible:outline-paper w-full dark:text-paper" id="price-apply" href="#application">
                 Залишити заявку
                 </a>
-              <button class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 disabled:cursor-not-allowed motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed disabled:bg-sand disabled:text-muted mt-4 w-full" id="price-apply-disabled" type="button" disabled hidden>
+              <button class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 disabled:cursor-not-allowed motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed disabled:bg-sand disabled:text-muted mt-4 w-full dark:text-paper" id="price-apply-disabled" type="button" disabled hidden>
                 Залишити заявку
               </button>
               <p class="mt-3 text-xs leading-relaxed text-sand">
@@ -365,18 +378,18 @@
             </p>
           </div>
           <div class="grid grid-cols-1 items-start gap-5 lg:grid-cols-[1.08fr_0.92fr] lg:gap-8" data-food-widget>
-            <form class="min-w-0 space-y-5 rounded-card border border-line bg-white p-5 shadow-card md:p-7" novalidate aria-describedby="food-form-note">
+            <form class="min-w-0 space-y-5 rounded-card border border-line bg-white p-5 shadow-card md:p-7 dark:bg-surface" novalidate aria-describedby="food-form-note">
               <p id="food-form-note" class="text-xs leading-relaxed text-muted">Порцію беріть з упаковки корму або з рекомендацій вашого ветеринара.</p>
               <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
                 <div class="min-w-0 text-sm font-semibold">
                   <label for="food-days">Кількість діб</label>
-                  <input id="food-days" name="days" data-field="days" type="number" inputmode="numeric" min="1" max="60" step="1" value="3" required aria-describedby="food-days-help food-days-error" aria-invalid="false" class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink transition-colors hover:border-ink motion-reduce:transition-none">
+                  <input id="food-days" name="days" data-field="days" type="number" inputmode="numeric" min="1" max="60" step="1" value="3" required aria-describedby="food-days-help food-days-error" aria-invalid="false" class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink transition-colors hover:border-ink motion-reduce:transition-none dark:bg-surface">
                   <p id="food-days-help" class="mt-1 text-xs leading-relaxed font-normal text-muted">Ціле число від 1 до 60.</p>
                   <p id="food-days-error" data-error="days" class="mt-1 text-sm font-semibold text-danger" hidden></p>
                 </div>
                 <div class="min-w-0 text-sm font-semibold">
                   <label for="food-portion">Порція на добу, г</label>
-                  <input id="food-portion" name="portion" data-field="portion" type="number" inputmode="decimal" min="10" max="2000" step="any" value="150" required aria-describedby="food-portion-help food-portion-error" aria-invalid="false" class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink transition-colors hover:border-ink motion-reduce:transition-none">
+                  <input id="food-portion" name="portion" data-field="portion" type="number" inputmode="decimal" min="10" max="2000" step="any" value="150" required aria-describedby="food-portion-help food-portion-error" aria-invalid="false" class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink transition-colors hover:border-ink motion-reduce:transition-none dark:bg-surface">
                   <p id="food-portion-help" class="mt-1 text-xs leading-relaxed font-normal text-muted">Сумарно за всі годування: від 10 до 2000&nbsp;г.</p>
                   <p id="food-portion-error" data-error="portion" class="mt-1 text-sm font-semibold text-danger" hidden></p>
                 </div>
@@ -391,7 +404,7 @@
               </div>
               <div class="min-w-0 text-sm font-semibold">
                 <label for="food-pack">Розмір упаковки</label>
-                <select id="food-pack" name="pack" data-field="pack" aria-describedby="food-pack-error" aria-invalid="false" class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink transition-colors hover:border-ink motion-reduce:transition-none">
+                <select id="food-pack" name="pack" data-field="pack" aria-describedby="food-pack-error" aria-invalid="false" class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink transition-colors hover:border-ink motion-reduce:transition-none dark:bg-surface">
                   <option value="85">Пауч або консерва · 85 г</option>
                   <option value="400" selected>Пачка · 400 г</option>
                   <option value="1500">Пакет · 1,5 кг</option>
@@ -444,21 +457,21 @@
             </div>
           </div>
           <ol class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-            <li class="min-w-0 rounded-card border border-line bg-white p-5 shadow-card sm:p-6">
+            <li class="min-w-0 rounded-card border border-line bg-white p-5 shadow-card sm:p-6 dark:bg-surface">
               <div class="mb-2 text-sm font-bold text-brand">01</div>
               <h3 class="mt-3 text-xl leading-tight">Розрахуйте</h3>
               <p class="mt-2 leading-relaxed text-muted">
                 Оберіть тариф, кількість діб та потрібні послуги.
               </p>
             </li>
-            <li class="min-w-0 rounded-card border border-line bg-white p-5 shadow-card sm:p-6">
+            <li class="min-w-0 rounded-card border border-line bg-white p-5 shadow-card sm:p-6 dark:bg-surface">
               <div class="mb-2 text-sm font-bold text-brand">02</div>
               <h3 class="mt-3 text-xl leading-tight">Залиште заявку</h3>
               <p class="mt-2 leading-relaxed text-muted">
                 Додайте контакти, ім’я улюбленця й бажані дати.
               </p>
             </li>
-            <li class="min-w-0 rounded-card border border-line bg-white p-5 shadow-card sm:p-6">
+            <li class="min-w-0 rounded-card border border-line bg-white p-5 shadow-card sm:p-6 dark:bg-surface">
               <div class="mb-2 text-sm font-bold text-brand">03</div>
               <h3 class="mt-3 text-xl leading-tight">Узгодьте перебування</h3>
               <p class="mt-2 leading-relaxed text-muted">
@@ -478,8 +491,8 @@
               </h2>
             </div>
           </div>
-          <div class="grid items-start gap-4 rounded-card border border-line bg-white p-5 shadow-card sm:grid-cols-[auto_1fr] sm:p-7 lg:grid-cols-[auto_1fr_auto] lg:items-center">
-            <img class="size-13 shrink-0 object-contain" src="assets/icons/review.webp" alt="" width="96" height="96" loading="lazy">
+          <div class="grid items-start gap-4 rounded-card border border-line bg-white p-5 shadow-card sm:grid-cols-[auto_1fr] sm:p-7 lg:grid-cols-[auto_1fr_auto] lg:items-center dark:bg-surface">
+            <img class="size-13 shrink-0 object-contain dark:invert dark:hue-rotate-180" src="assets/icons/review.webp" alt="" width="96" height="96" loading="lazy">
             <div>
               <h3 class="text-xl leading-tight">
                 Тут з’являться історії власників
@@ -501,19 +514,19 @@
             <h2 id="gallery-title" class="text-2xl leading-tight lg:text-3xl">Як минає день у «Лапці»</h2>
             <p class="mt-4 leading-relaxed text-muted">Гортайте фото або натисніть на будь-яке, щоб переглянути його збільшеним.</p>
           </div>
-          <p class="text-xs leading-relaxed text-muted lg:max-w-xs lg:text-right">Перше фото — концепт інтер’єру готелю, інші — ілюстративні фото з Unsplash.</p>
+          <p class="text-xs leading-relaxed text-muted lg:max-w-xs lg:text-right">Перше фото — ШІ-концепт інтер’єру з ЛР № 3, інші — ШІ-ілюстрації у фірмовій палітрі. Стокових фото немає.</p>
         </div>
         <div class="swiper gallery-swiper" aria-label="Галерея фото готелю">
           <div class="swiper-wrapper">
               <div class="swiper-slide">
-                <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card">
+                <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card dark:bg-surface">
                   <a href="assets/images/lapka-interior.webp" data-fancybox="lapka-gallery" data-caption="Світла кімната відпочинку. Окремі лежанки для котів і собак у спокійному просторі." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Світла кімната відпочинку»">
                     <picture>
                       <source type="image/avif" srcset="assets/images/lapka-interior-640.avif 640w, assets/images/lapka-interior-960.avif 960w, assets/images/lapka-interior-1280.avif 1280w, assets/images/lapka-interior-1672.avif 1672w" sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw">
                       <source type="image/webp" srcset="assets/images/lapka-interior-640.webp 640w, assets/images/lapka-interior-960.webp 960w, assets/images/lapka-interior-1280.webp 1280w, assets/images/lapka-interior.webp 1672w" sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw">
                       <img src="assets/images/lapka-interior-640.webp" alt="Кіт і собака відпочивають у лежанках у світлій кімнаті" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
                     </picture>
-                    <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card" aria-hidden="true">
+                    <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card dark:bg-surface/90" aria-hidden="true">
                       <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
                     </span>
                   </a>
@@ -524,10 +537,10 @@
                 </figure>
               </div>
               <div class="swiper-slide">
-                <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card">
-                  <a href="https://images.unsplash.com/photo-1541188495357-ad2dc89487f4?w=1600&auto=format&q=80" data-fancybox="lapka-gallery" data-caption="Індивідуальне місце для кота. Власна лежанка та тиша, щоб кіт швидше звик до нового місця." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Індивідуальне місце для кота»">
-                    <img src="https://images.unsplash.com/photo-1541188495357-ad2dc89487f4?w=800&h=600&fit=crop&auto=format&q=75" alt="Рудий кіт спить у м’якій білій лежанці" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
-                    <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card" aria-hidden="true">
+                <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card dark:bg-surface">
+                  <a href="assets/images/gallery/cat-bed.svg" data-type="image" data-fancybox="lapka-gallery" data-caption="Індивідуальне місце для кота. Власна лежанка та тиша, щоб кіт швидше звик до нового місця." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Індивідуальне місце для кота»">
+                    <img src="assets/images/gallery/cat-bed.svg" alt="Рудий кіт спить у власній лежанці (ілюстрація)" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
+                    <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card dark:bg-surface/90" aria-hidden="true">
                       <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
                     </span>
                   </a>
@@ -538,10 +551,10 @@
                 </figure>
               </div>
               <div class="swiper-slide">
-                <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card">
-                  <a href="https://images.unsplash.com/photo-1530700131180-d43d9b8cc41f?w=1600&auto=format&q=80" data-fancybox="lapka-gallery" data-caption="Прогулянки за розпорядком. Песики гуляють у звичний для них час і в комфортному темпі." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Прогулянки за розпорядком»">
-                    <img src="https://images.unsplash.com/photo-1530700131180-d43d9b8cc41f?w=800&h=600&fit=crop&auto=format&q=75" alt="Золотистий ретривер на прогулянці на повідку" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
-                    <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card" aria-hidden="true">
+                <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card dark:bg-surface">
+                  <a href="assets/images/gallery/walk.svg" data-type="image" data-fancybox="lapka-gallery" data-caption="Прогулянки за розпорядком. Песики гуляють у звичний для них час і в комфортному темпі." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Прогулянки за розпорядком»">
+                    <img src="assets/images/gallery/walk.svg" alt="Золотистий ретривер на прогулянці на повідку в парку (ілюстрація)" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
+                    <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card dark:bg-surface/90" aria-hidden="true">
                       <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
                     </span>
                   </a>
@@ -552,10 +565,10 @@
                 </figure>
               </div>
               <div class="swiper-slide">
-                <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card">
-                  <a href="https://images.unsplash.com/photo-1695023267262-7f4ab64152b2?w=1600&auto=format&q=80" data-fancybox="lapka-gallery" data-caption="Звичний корм за вашим планом. Годуємо тим кормом і в ті години, які ви вказали в заявці." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Звичний корм за вашим планом»">
-                    <img src="https://images.unsplash.com/photo-1695023267262-7f4ab64152b2?w=800&h=600&fit=crop&auto=format&q=75" alt="Пес їсть корм із металевої миски" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
-                    <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card" aria-hidden="true">
+                <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card dark:bg-surface">
+                  <a href="assets/images/gallery/eating.svg" data-type="image" data-fancybox="lapka-gallery" data-caption="Звичний корм за вашим планом. Годуємо тим кормом і в ті години, які ви вказали в заявці." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Звичний корм за вашим планом»">
+                    <img src="assets/images/gallery/eating.svg" alt="Пес їсть звичний корм із миски (ілюстрація)" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
+                    <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card dark:bg-surface/90" aria-hidden="true">
                       <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
                     </span>
                   </a>
@@ -566,10 +579,10 @@
                 </figure>
               </div>
               <div class="swiper-slide">
-                <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card">
-                  <a href="https://images.unsplash.com/photo-1545249390-6bdfa286032f?w=1600&auto=format&q=80" data-fancybox="lapka-gallery" data-caption="Індивідуальна гра. Додаткова послуга: час для гри з іграшками та кігтеточкою." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Індивідуальна гра»">
-                    <img src="https://images.unsplash.com/photo-1545249390-6bdfa286032f?w=800&h=600&fit=crop&auto=format&q=75" alt="Кошеня грає з іграшкою на кігтеточці" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
-                    <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card" aria-hidden="true">
+                <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card dark:bg-surface">
+                  <a href="assets/images/gallery/play.svg" data-type="image" data-fancybox="lapka-gallery" data-caption="Індивідуальна гра. Додаткова послуга: час для гри з іграшками та кігтеточкою." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Індивідуальна гра»">
+                    <img src="assets/images/gallery/play.svg" alt="Смугасте кошеня грає з клубком біля кігтеточки (ілюстрація)" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
+                    <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card dark:bg-surface/90" aria-hidden="true">
                       <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
                     </span>
                   </a>
@@ -580,10 +593,10 @@
                 </figure>
               </div>
               <div class="swiper-slide">
-                <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card">
-                  <a href="https://images.unsplash.com/photo-1598397678815-c5dc869035b8?w=1600&auto=format&q=80" data-fancybox="lapka-gallery" data-caption="Щоденний догляд і відпочинок. Стежимо за самопочуттям та спокійним сном улюбленця." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Щоденний догляд і відпочинок»">
-                    <img src="https://images.unsplash.com/photo-1598397678815-c5dc869035b8?w=800&h=600&fit=crop&auto=format&q=75" alt="Німецька вівчарка спить на сірій лежанці" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
-                    <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card" aria-hidden="true">
+                <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card dark:bg-surface">
+                  <a href="assets/images/gallery/sleep.svg" data-type="image" data-fancybox="lapka-gallery" data-caption="Щоденний догляд і відпочинок. Стежимо за самопочуттям та спокійним сном улюбленця." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Щоденний догляд і відпочинок»">
+                    <img src="assets/images/gallery/sleep.svg" alt="Пес відпочиває на м’якій лежанці (ілюстрація)" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
+                    <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card dark:bg-surface/90" aria-hidden="true">
                       <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
                     </span>
                   </a>
@@ -594,10 +607,10 @@
                 </figure>
               </div>
               <div class="swiper-slide">
-                <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card">
-                  <a href="https://images.unsplash.com/photo-1573435567032-ff5982925350?w=1600&auto=format&q=80" data-fancybox="lapka-gallery" data-caption="Фотооновлення для власника. За бажанням щодня надсилаємо фото, щоб ви були спокійні." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Фотооновлення для власника»">
-                    <img src="https://images.unsplash.com/photo-1573435567032-ff5982925350?w=800&h=600&fit=crop&auto=format&q=75" alt="Смугастий кіт і пес поруч на дивані" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
-                    <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card" aria-hidden="true">
+                <figure class="flex h-full flex-col overflow-hidden rounded-card border border-line bg-white shadow-card dark:bg-surface">
+                  <a href="assets/images/gallery/photo-update.svg" data-type="image" data-fancybox="lapka-gallery" data-caption="Фотооновлення для власника. За бажанням щодня надсилаємо фото, щоб ви були спокійні." class="group relative block aspect-[4/3] overflow-hidden bg-sand/40" aria-label="Відкрити фото «Фотооновлення для власника»">
+                    <img src="assets/images/gallery/photo-update.svg" alt="Телефон власника з фотооновленням: кіт і пес (ілюстрація)" width="800" height="600" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transition-none">
+                    <span class="absolute right-3 bottom-3 flex size-10 items-center justify-center rounded-full bg-white/90 text-brand shadow-card dark:bg-surface/90" aria-hidden="true">
                       <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
                     </span>
                   </a>
@@ -612,14 +625,14 @@
         <div class="gallery-controls mt-6 flex items-center justify-between gap-4">
           <div class="gallery-pagination flex flex-wrap items-center gap-1"></div>
           <div class="flex shrink-0 items-center gap-2">
-            <button type="button" class="gallery-autoplay inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-input bg-white text-brand transition-colors hover:bg-sand/60 disabled:opacity-40 motion-reduce:transition-none" aria-pressed="false" aria-label="Зупинити автопрокрутку">
+            <button type="button" class="gallery-autoplay inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-input bg-white text-brand transition-colors hover:bg-sand/60 disabled:opacity-40 motion-reduce:transition-none dark:bg-surface" aria-pressed="false" aria-label="Зупинити автопрокрутку">
               <svg class="size-5" data-icon="pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
               <svg class="hidden size-5" data-icon="play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>
             </button>
-            <button type="button" class="gallery-prev inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-input bg-white text-brand transition-colors hover:bg-sand/60 disabled:opacity-40 motion-reduce:transition-none" aria-label="Попередній слайд">
+            <button type="button" class="gallery-prev inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-input bg-white text-brand transition-colors hover:bg-sand/60 disabled:opacity-40 motion-reduce:transition-none dark:bg-surface" aria-label="Попередній слайд">
               <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
             </button>
-            <button type="button" class="gallery-next inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-input bg-white text-brand transition-colors hover:bg-sand/60 disabled:opacity-40 motion-reduce:transition-none" aria-label="Наступний слайд">
+            <button type="button" class="gallery-next inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-input bg-white text-brand transition-colors hover:bg-sand/60 disabled:opacity-40 motion-reduce:transition-none dark:bg-surface" aria-label="Наступний слайд">
               <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
             </button>
           </div>
@@ -632,7 +645,7 @@
     <h2 id="media-title" class="text-2xl leading-tight lg:text-3xl">Корисно для власників</h2>
     <p class="mt-3 max-w-3xl leading-relaxed text-muted">Погляньте на поради про денний догляд і перевірте погоду для прогулянки у Львові.</p>
     <div class="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-2">
-      <figure class="min-w-0 rounded-card border border-line bg-white p-5 shadow-card md:p-7">
+      <figure class="min-w-0 rounded-card border border-line bg-white p-5 shadow-card md:p-7 dark:bg-surface">
         <h3 class="mb-4 text-xl leading-tight">Як обирати денний догляд</h3>
         <!-- МЕДІА 1: YouTube. Адаптивний контейнер 16:9, доступна назва та lazy loading. -->
         <div class="aspect-video overflow-hidden rounded-field bg-ink">
@@ -645,7 +658,7 @@
         <p class="mb-3 text-sm font-semibold text-brand">ПОГОДА ДЛЯ ПРОГУЛЯНОК</p>
         <h3 id="weather-title" class="text-xl leading-tight">Львів зараз</h3>
         <div id="weather-content" class="mt-5" role="status" aria-live="polite"><p class="text-muted">Завантажуємо актуальну погоду…</p></div>
-        <button id="weather-refresh" type="button" class="mt-5 inline-flex min-h-11 items-center justify-center rounded-full border border-input bg-white px-5 py-2.5 text-sm font-semibold transition-colors hover:bg-sand/60">Оновити погоду</button>
+        <button id="weather-refresh" type="button" class="mt-5 inline-flex min-h-11 items-center justify-center rounded-full border border-input bg-white px-5 py-2.5 text-sm font-semibold transition-colors hover:bg-sand/60 dark:bg-surface">Оновити погоду</button>
         <p class="mt-4 text-sm leading-relaxed text-muted">Модельні погодні дані <a href="https://open-meteo.com/" class="font-semibold text-brand underline" target="_blank" rel="noopener noreferrer">Open-Meteo</a>. Погода допомагає спланувати прогулянку.</p>
       </aside>
     </div>
@@ -660,7 +673,7 @@
               Зазначте бажані дати та особливі потреби. Це перший крок до
               узгодження перебування.
             </p>
-            <div class="calculation-reference my-5 space-y-2 rounded-card border border-line bg-white p-5 shadow-card">
+            <div class="calculation-reference my-5 space-y-2 rounded-card border border-line bg-white p-5 shadow-card dark:bg-surface">
               <span class="text-[0.7rem] font-bold tracking-[0.11em] text-brand uppercase">Ваш орієнтир вартості</span>
               <b id="application-price-label" hidden></b>
               <p class="text-sm">
@@ -687,15 +700,15 @@
             </div>
           </div>
           <div id="application-content">
-            <form id="application-form" class="min-w-0 space-y-4 rounded-card border border-line bg-white p-5 shadow-card md:p-7" novalidate="" aria-describedby="demo-form-note">
+            <form id="application-form" class="min-w-0 space-y-4 rounded-card border border-line bg-white p-5 shadow-card md:p-7 dark:bg-surface" novalidate="" aria-describedby="demo-form-note">
               <p id="demo-form-note" class="mb-4 text-sm leading-relaxed text-muted">Навчальна форма: перевіряє введені дані у браузері. Заявка не надсилається адміністратору й не бронює місце.</p><div class="min-w-0 text-sm font-semibold">
                 <label for="owner">Ваше ім’я *</label>
-                <input class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger" id="owner" name="owner" autocomplete="given-name" required="" maxlength="80" placeholder="Як до вас звертатися" value="" aria-describedby="owner-error">
+                <input class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger dark:bg-surface" id="owner" name="owner" autocomplete="given-name" required="" maxlength="80" placeholder="Як до вас звертатися" value="" aria-describedby="owner-error">
                 <p class="mt-1 text-sm font-semibold text-danger" id="owner-error" hidden=""></p>
               </div>
               <div class="min-w-0 text-sm font-semibold">
                 <label for="phone">Телефон *</label>
-                <input class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger" id="phone" name="phone" autocomplete="tel" type="tel" inputmode="tel" required="" maxlength="30" placeholder="+380 67 123 45 67" value="" aria-describedby="phone-help phone-error">
+                <input class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger dark:bg-surface" id="phone" name="phone" autocomplete="tel" type="tel" inputmode="tel" required="" maxlength="30" placeholder="+380 67 123 45 67" value="" aria-describedby="phone-help phone-error">
                 <p class="mt-1 text-xs leading-relaxed text-muted" id="phone-help">
                   Номер для узгодження перебування.
                 </p>
@@ -704,7 +717,7 @@
               <div class="grid grid-cols-1 gap-3 text-sm font-semibold sm:grid-cols-2">
                 <div class="min-w-0">
                   <label for="application-pet">Вид тварини *</label>
-                  <select class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger" id="application-pet" name="pet" required="" aria-describedby="pet-error">
+                  <select class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger dark:bg-surface" id="application-pet" name="pet" required="" aria-describedby="pet-error">
                     <option value="">Оберіть вид</option>
                     <option value="cat">Кіт</option>
                     <option value="dog">Собака</option>
@@ -713,7 +726,7 @@
                 </div>
                 <div class="min-w-0">
                   <label for="petname">Ім’я улюбленця *</label>
-                  <input class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger" id="petname" name="petname" required="" maxlength="100" placeholder="Наприклад, Марсик" value="" aria-describedby="petname-error">
+                  <input class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger dark:bg-surface" id="petname" name="petname" required="" maxlength="100" placeholder="Наприклад, Марсик" value="" aria-describedby="petname-error">
                   <p class="mt-1 text-sm font-semibold text-danger" id="petname-error" hidden=""></p>
                 </div>
               </div>
@@ -722,12 +735,12 @@
                 <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
                   <div>
                     <label for="arrival">Заїзд</label>
-                    <input class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger" id="arrival" name="arrival" type="date" required="" value="" aria-describedby="dates-help arrival-error">
+                    <input class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger dark:bg-surface" id="arrival" name="arrival" type="date" required="" value="" aria-describedby="dates-help arrival-error">
                     <p class="mt-1 text-sm font-semibold text-danger" id="arrival-error" hidden=""></p>
                   </div>
                   <div>
                     <label for="departure">Виїзд</label>
-                    <input class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger" id="departure" name="departure" type="date" required="" value="" aria-describedby="dates-help departure-error">
+                    <input class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger dark:bg-surface" id="departure" name="departure" type="date" required="" value="" aria-describedby="dates-help departure-error">
                     <p class="mt-1 text-sm font-semibold text-danger" id="departure-error" hidden=""></p>
                   </div>
                 </div>
@@ -740,10 +753,10 @@
                   Коментар
                   <span class="font-normal text-muted">· необов’язково</span>
                 </label>
-                <textarea class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger" id="comment" name="comment" rows="3" maxlength="500" placeholder="Звички, харчування або запитання"></textarea>
+                <textarea class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger dark:bg-surface" id="comment" name="comment" rows="3" maxlength="500" placeholder="Звички, харчування або запитання"></textarea>
               </div>
               <div class="my-3 rounded-field border border-danger/40 bg-danger/8 p-3 text-sm text-danger" id="submit-error" role="alert" hidden=""></div>
-              <button type="button" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 disabled:cursor-not-allowed motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed focus-visible:outline-brand disabled:bg-sand disabled:text-muted w-full aria-busy:cursor-wait" id="submit-application">Перевірити заявку</button>
+              <button type="button" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 disabled:cursor-not-allowed motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed focus-visible:outline-brand disabled:bg-sand disabled:text-muted w-full aria-busy:cursor-wait dark:text-paper" id="submit-application">Перевірити заявку</button>
               <p class="mt-3 text-xs leading-relaxed text-muted">
                 Перевірка даних відбувається у вашому браузері.
               </p>
@@ -757,11 +770,11 @@
       <div><p class="mb-3 text-sm font-semibold text-brand">ЗНАЙОМСТВО ПОЧИНАЄТЬСЯ ТУТ</p><h2 id="contacts-title" class="text-2xl leading-tight lg:text-3xl">Зустрінемось у Львові</h2>
         <p class="mt-4 leading-relaxed text-muted">Залиште заявку з датами перебування та інформацією про улюбленця. Остаточні умови й місце зустрічі потрібно узгодити перед заїздом.</p>
         <p class="mt-3 text-sm leading-relaxed text-muted">На карті показано центр Львова як орієнтир навчального проєкту. Це не підтверджена адреса готелю.</p>
-        <div class="mt-5 flex flex-wrap gap-3"><a href="#application" class="inline-flex min-h-11 items-center justify-center rounded-full border border-transparent bg-brand px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-brand-hover">Підготувати заявку</a>
+        <div class="mt-5 flex flex-wrap gap-3"><a href="#application" class="inline-flex min-h-11 items-center justify-center rounded-full border border-transparent bg-brand px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-brand-hover dark:text-paper">Підготувати заявку</a>
         <a href="https://www.google.com/maps?q=Lviv,Ukraine" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-11 items-center rounded-full border border-input px-5 py-2.5 text-sm font-semibold transition-colors hover:bg-sand/60">Відкрити Google Maps</a></div></div>
       <figure class="min-w-0">
         <!-- МЕДІА 3: інтерактивна Google Maps, 16:9, без ключа API. -->
-        <div class="aspect-video overflow-hidden rounded-card border border-line bg-white shadow-card"><iframe src="https://maps.google.com/maps?q=Lviv,Ukraine&amp;z=13&amp;output=embed" title="Інтерактивна карта центру Львова — орієнтир навчального проєкту Лапка" class="h-full w-full border-0" width="640" height="360" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+        <div class="aspect-video overflow-hidden rounded-card border border-line bg-white shadow-card dark:bg-surface"><iframe src="https://maps.google.com/maps?q=Lviv,Ukraine&amp;z=13&amp;output=embed" title="Інтерактивна карта центру Львова — орієнтир навчального проєкту Лапка" class="h-full w-full border-0" width="640" height="360" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
         <figcaption class="mt-3 text-sm text-muted">Карту можна масштабувати та пересувати.</figcaption>
       </figure>
     </div>
@@ -773,46 +786,46 @@
           <h2 id="feedback-title" class="text-2xl leading-tight lg:text-3xl">Маєте запитання? Напишіть нам</h2>
           <p class="mt-4 leading-relaxed text-muted">Розкажіть, що вас цікавить: умови проживання, тарифи чи особливий догляд. Поля із зірочкою обов’язкові.</p>
 
-          <form id="feedbackForm" class="mt-6 grid grid-cols-1 gap-x-5 gap-y-5 rounded-card border border-line bg-white p-5 shadow-card sm:p-7 md:grid-cols-2" method="post" aria-describedby="feedback-demo-note" data-feedback-form>
+          <form id="feedbackForm" class="mt-6 grid grid-cols-1 gap-x-5 gap-y-5 rounded-card border border-line bg-white p-5 shadow-card sm:p-7 md:grid-cols-2 dark:bg-surface" method="post" aria-describedby="feedback-demo-note" data-feedback-form>
             <p id="feedback-demo-note" class="text-sm leading-relaxed text-muted md:col-span-2">Навчальна форма: дані перевіряються у вашому браузері й нікуди не надсилаються.</p>
 
             <div class="min-w-0" data-field="name">
-              <label for="fb-name" class="block text-sm font-semibold">Ім’я <span class="text-red-700" aria-hidden="true">*</span></label>
+              <label for="fb-name" class="block text-sm font-semibold">Ім’я <span class="text-red-700 dark:text-red-300" aria-hidden="true">*</span></label>
               <div class="relative mt-1">
-                <input id="fb-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="50" spellcheck="false" aria-describedby="fb-name-hint fb-name-error" aria-invalid="false" class="block min-h-12 w-full min-w-0 rounded-field border border-input bg-white py-3 pr-11 pl-4 text-base text-ink transition-colors duration-200 motion-reduce:transition-none">
-                <svg data-state-icon="success" class="pointer-events-none absolute top-1/2 right-3.5 hidden size-5 -translate-y-1/2 text-green-700" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg>
-                <svg data-state-icon="error" class="pointer-events-none absolute top-1/2 right-3.5 hidden size-5 -translate-y-1/2 text-red-700" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5v.01"/></svg>
+                <input id="fb-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="50" spellcheck="false" aria-describedby="fb-name-hint fb-name-error" aria-invalid="false" class="block min-h-12 w-full min-w-0 rounded-field border border-input bg-white py-3 pr-11 pl-4 text-base text-ink transition-colors duration-200 motion-reduce:transition-none dark:bg-surface">
+                <svg data-state-icon="success" class="pointer-events-none absolute top-1/2 right-3.5 hidden size-5 -translate-y-1/2 text-green-700 dark:text-green-300" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg>
+                <svg data-state-icon="error" class="pointer-events-none absolute top-1/2 right-3.5 hidden size-5 -translate-y-1/2 text-red-700 dark:text-red-300" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5v.01"/></svg>
               </div>
               <p id="fb-name-hint" class="mt-1 text-xs leading-relaxed text-muted">Від 2 до 50 літер, можна апостроф і дефіс.</p>
-              <p id="fb-name-error" class="mt-1 hidden text-sm font-semibold text-red-700"></p>
+              <p id="fb-name-error" class="mt-1 hidden text-sm font-semibold text-red-700 dark:text-red-300"></p>
             </div>
 
             <div class="min-w-0" data-field="email">
-              <label for="fb-email" class="block text-sm font-semibold">Електронна пошта <span class="text-red-700" aria-hidden="true">*</span></label>
+              <label for="fb-email" class="block text-sm font-semibold">Електронна пошта <span class="text-red-700 dark:text-red-300" aria-hidden="true">*</span></label>
               <div class="relative mt-1">
-                <input id="fb-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" required maxlength="254" aria-describedby="fb-email-hint fb-email-error" aria-invalid="false" class="block min-h-12 w-full min-w-0 rounded-field border border-input bg-white py-3 pr-11 pl-4 text-base text-ink transition-colors duration-200 motion-reduce:transition-none">
-                <svg data-state-icon="success" class="pointer-events-none absolute top-1/2 right-3.5 hidden size-5 -translate-y-1/2 text-green-700" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg>
-                <svg data-state-icon="error" class="pointer-events-none absolute top-1/2 right-3.5 hidden size-5 -translate-y-1/2 text-red-700" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5v.01"/></svg>
+                <input id="fb-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" required maxlength="254" aria-describedby="fb-email-hint fb-email-error" aria-invalid="false" class="block min-h-12 w-full min-w-0 rounded-field border border-input bg-white py-3 pr-11 pl-4 text-base text-ink transition-colors duration-200 motion-reduce:transition-none dark:bg-surface">
+                <svg data-state-icon="success" class="pointer-events-none absolute top-1/2 right-3.5 hidden size-5 -translate-y-1/2 text-green-700 dark:text-green-300" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg>
+                <svg data-state-icon="error" class="pointer-events-none absolute top-1/2 right-3.5 hidden size-5 -translate-y-1/2 text-red-700 dark:text-red-300" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5v.01"/></svg>
               </div>
               <p id="fb-email-hint" class="mt-1 text-xs leading-relaxed text-muted">Наприклад: name@gmail.com</p>
-              <p id="fb-email-error" class="mt-1 hidden text-sm font-semibold text-red-700"></p>
+              <p id="fb-email-error" class="mt-1 hidden text-sm font-semibold text-red-700 dark:text-red-300"></p>
             </div>
 
             <div class="min-w-0" data-field="phone">
-              <label for="fb-phone" class="block text-sm font-semibold">Телефон <span class="text-red-700" aria-hidden="true">*</span></label>
+              <label for="fb-phone" class="block text-sm font-semibold">Телефон <span class="text-red-700 dark:text-red-300" aria-hidden="true">*</span></label>
               <div class="relative mt-1">
-                <input id="fb-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required pattern="^\+380\d{9}$" placeholder="+380XXXXXXXXX" aria-describedby="fb-phone-hint fb-phone-note fb-phone-error" aria-invalid="false" class="block min-h-12 w-full min-w-0 rounded-field border border-input bg-white py-3 pr-11 pl-4 text-base text-ink tabular-nums transition-colors duration-200 placeholder:text-muted/70 motion-reduce:transition-none">
-                <svg data-state-icon="success" class="pointer-events-none absolute top-1/2 right-3.5 hidden size-5 -translate-y-1/2 text-green-700" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg>
-                <svg data-state-icon="error" class="pointer-events-none absolute top-1/2 right-3.5 hidden size-5 -translate-y-1/2 text-red-700" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5v.01"/></svg>
+                <input id="fb-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required pattern="^\+380\d{9}$" placeholder="+380XXXXXXXXX" aria-describedby="fb-phone-hint fb-phone-note fb-phone-error" aria-invalid="false" class="block min-h-12 w-full min-w-0 rounded-field border border-input bg-white py-3 pr-11 pl-4 text-base text-ink tabular-nums transition-colors duration-200 placeholder:text-muted/70 motion-reduce:transition-none dark:bg-surface">
+                <svg data-state-icon="success" class="pointer-events-none absolute top-1/2 right-3.5 hidden size-5 -translate-y-1/2 text-green-700 dark:text-green-300" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg>
+                <svg data-state-icon="error" class="pointer-events-none absolute top-1/2 right-3.5 hidden size-5 -translate-y-1/2 text-red-700 dark:text-red-300" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5v.01"/></svg>
               </div>
               <p id="fb-phone-hint" class="mt-1 text-xs leading-relaxed text-muted">Формат +380 і 9 цифр. Номер з 0 доповнимо кодом країни.</p>
               <p id="fb-phone-note" class="mt-1 text-xs leading-relaxed text-brand" aria-live="polite"></p>
-              <p id="fb-phone-error" class="mt-1 hidden text-sm font-semibold text-red-700"></p>
+              <p id="fb-phone-error" class="mt-1 hidden text-sm font-semibold text-red-700 dark:text-red-300"></p>
             </div>
 
             <div class="min-w-0">
               <label for="fb-topic" class="block text-sm font-semibold">Тема <span class="font-normal text-muted">· необов’язково</span></label>
-              <select id="fb-topic" name="topic" class="mt-1 block min-h-12 w-full min-w-0 rounded-field border border-input bg-white px-4 py-3 text-base text-ink transition-colors duration-200 hover:border-ink motion-reduce:transition-none">
+              <select id="fb-topic" name="topic" class="mt-1 block min-h-12 w-full min-w-0 rounded-field border border-input bg-white px-4 py-3 text-base text-ink transition-colors duration-200 hover:border-ink motion-reduce:transition-none dark:bg-surface">
                 <option value="general">Загальне питання</option>
                 <option value="cats">Проживання кота</option>
                 <option value="dogs">Проживання собаки</option>
@@ -822,25 +835,25 @@
             </div>
 
             <div class="min-w-0 md:col-span-2" data-field="message">
-              <label for="fb-message" class="block text-sm font-semibold">Повідомлення <span class="text-red-700" aria-hidden="true">*</span></label>
+              <label for="fb-message" class="block text-sm font-semibold">Повідомлення <span class="text-red-700 dark:text-red-300" aria-hidden="true">*</span></label>
               <div class="relative mt-1">
-                <textarea id="fb-message" name="message" rows="5" required minlength="10" maxlength="1000" aria-describedby="fb-message-hint fb-message-counter fb-message-error" aria-invalid="false" class="block min-h-32 w-full min-w-0 resize-y rounded-field border border-input bg-white py-3 pr-11 pl-4 text-base leading-relaxed text-ink transition-colors duration-200 motion-reduce:transition-none"></textarea>
-                <svg data-state-icon="success" class="pointer-events-none absolute top-3.5 right-3.5 hidden size-5 text-green-700" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg>
-                <svg data-state-icon="error" class="pointer-events-none absolute top-3.5 right-3.5 hidden size-5 text-red-700" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5v.01"/></svg>
+                <textarea id="fb-message" name="message" rows="5" required minlength="10" maxlength="1000" aria-describedby="fb-message-hint fb-message-counter fb-message-error" aria-invalid="false" class="block min-h-32 w-full min-w-0 resize-y rounded-field border border-input bg-white py-3 pr-11 pl-4 text-base leading-relaxed text-ink transition-colors duration-200 motion-reduce:transition-none dark:bg-surface"></textarea>
+                <svg data-state-icon="success" class="pointer-events-none absolute top-3.5 right-3.5 hidden size-5 text-green-700 dark:text-green-300" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg>
+                <svg data-state-icon="error" class="pointer-events-none absolute top-3.5 right-3.5 hidden size-5 text-red-700 dark:text-red-300" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5v.01"/></svg>
               </div>
               <div class="mt-1 flex flex-wrap items-start justify-between gap-x-4 gap-y-1">
                 <p id="fb-message-hint" class="text-xs leading-relaxed text-muted">Щонайменше 10 символів.</p>
                 <p id="fb-message-counter" class="text-xs text-muted tabular-nums"><span data-counter>0</span> / 1000</p>
               </div>
-              <p id="fb-message-error" class="mt-1 hidden text-sm font-semibold text-red-700"></p>
+              <p id="fb-message-error" class="mt-1 hidden text-sm font-semibold text-red-700 dark:text-red-300"></p>
             </div>
 
             <div class="min-w-0 md:col-span-2" data-field="agreement">
               <div class="flex items-start gap-3">
                 <input id="fb-agreement" name="agreement" type="checkbox" value="yes" required aria-describedby="fb-agreement-error" aria-invalid="false" class="mt-0.5 size-5 shrink-0 cursor-pointer accent-brand">
-                <label for="fb-agreement" class="cursor-pointer text-sm leading-relaxed">Погоджуюся з політикою конфіденційності та обробкою моїх даних для відповіді на звернення <span class="text-red-700" aria-hidden="true">*</span></label>
+                <label for="fb-agreement" class="cursor-pointer text-sm leading-relaxed">Погоджуюся з політикою конфіденційності та обробкою моїх даних для відповіді на звернення <span class="text-red-700 dark:text-red-300" aria-hidden="true">*</span></label>
               </div>
-              <p id="fb-agreement-error" class="mt-1 hidden pl-8 text-sm font-semibold text-red-700"></p>
+              <p id="fb-agreement-error" class="mt-1 hidden pl-8 text-sm font-semibold text-red-700 dark:text-red-300"></p>
               <details class="mt-2 pl-8 text-sm text-muted">
                 <summary class="inline-flex min-h-11 cursor-pointer items-center rounded-sm font-semibold text-brand underline underline-offset-4">Політика конфіденційності коротко</summary>
                 <p class="mt-1 leading-relaxed">У навчальній версії сайту дані не передаються на сервер і не зберігаються: після перевірки форма очищується. У робочій версії ім’я, пошту й телефон використовували б лише для відповіді на ваше звернення.</p>
@@ -848,8 +861,8 @@
             </div>
 
             <div class="min-w-0 md:col-span-2">
-              <div id="feedback-summary" class="mb-4 hidden rounded-field border border-red-500 bg-red-50 p-3 text-sm font-semibold text-red-700" role="alert"></div>
-              <button id="feedback-submit" type="submit" class="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full border border-transparent bg-brand px-6 py-3 text-base font-semibold text-white transition-colors duration-200 hover:bg-brand-hover active:bg-brand-pressed disabled:cursor-wait disabled:opacity-80 motion-reduce:transition-none sm:w-auto sm:min-w-56">
+              <div id="feedback-summary" class="mb-4 hidden rounded-field border border-red-500 bg-red-50 p-3 text-sm font-semibold text-red-700 dark:text-red-300 dark:bg-red-950/40" role="alert"></div>
+              <button id="feedback-submit" type="submit" class="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full border border-transparent bg-brand px-6 py-3 text-base font-semibold text-white transition-colors duration-200 hover:bg-brand-hover active:bg-brand-pressed disabled:cursor-wait disabled:opacity-80 motion-reduce:transition-none sm:w-auto sm:min-w-56 dark:text-paper">
                 <svg data-submit-spinner class="hidden size-5 animate-spin motion-reduce:animate-none" aria-hidden="true" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-opacity=".3" stroke-width="3"/><path d="M21 12a9 9 0 0 0-9-9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
                 <span data-submit-label>Надіслати</span>
               </button>
@@ -859,26 +872,26 @@
       </div>
     </section>
     </main>
-    <dialog id="feedback-modal" aria-labelledby="feedback-modal-title" aria-describedby="feedback-modal-text" class="m-auto w-[calc(100%-2rem)] max-w-md rounded-card border border-line bg-white p-0 text-ink shadow-card backdrop:bg-ink/60">
+    <dialog id="feedback-modal" aria-labelledby="feedback-modal-title" aria-describedby="feedback-modal-text" class="m-auto w-[calc(100%-2rem)] max-w-md rounded-card border border-line bg-white p-0 text-ink shadow-card backdrop:bg-ink/60 dark:bg-surface dark:backdrop:bg-black/70">
       <div class="p-6 text-center sm:p-8" data-modal-card>
         <div class="mx-auto mb-4 flex size-14 items-center justify-center rounded-full bg-moss text-brand">
           <svg class="size-7" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4 10-10"/></svg>
         </div>
         <h2 id="feedback-modal-title" class="text-2xl leading-tight">Дякуємо<span data-modal-name></span>!</h2>
         <p id="feedback-modal-text" class="mt-3 leading-relaxed text-muted">Форма успішно пройшла клієнтську валідацію. Це демонстрація успішного надсилання: дані не передано на сервер і не збережено.</p>
-        <button type="button" data-modal-close autofocus class="mt-6 inline-flex min-h-12 w-full items-center justify-center rounded-full border border-transparent bg-brand px-6 py-3 text-base font-semibold text-white transition-colors duration-200 hover:bg-brand-hover active:bg-brand-pressed motion-reduce:transition-none">Закрити</button>
+        <button type="button" data-modal-close autofocus class="mt-6 inline-flex min-h-12 w-full items-center justify-center rounded-full border border-transparent bg-brand px-6 py-3 text-base font-semibold text-white transition-colors duration-200 hover:bg-brand-hover active:bg-brand-pressed motion-reduce:transition-none dark:text-paper">Закрити</button>
         <p class="mt-3 text-xs text-muted">Вікно також закривається клавішею Esc або кліком поза ним.</p>
       </div>
     </dialog>
 
     <template id="application-success">
-      <div class="space-y-3 rounded-card border border-line bg-white p-5 shadow-card md:p-7" role="status" tabindex="-1" id="success-panel">
+      <div class="space-y-3 rounded-card border border-line bg-white p-5 shadow-card md:p-7 dark:bg-surface" role="status" tabindex="-1" id="success-panel">
         <div class="mb-3 w-fit rounded-full bg-moss px-3 py-2 text-lg font-bold text-brand">
           ✓
         </div>
         <h3 class="text-xl leading-tight">Заявка готова</h3>
         <p class="mt-2 leading-relaxed text-muted">Дані перевірено у браузері. Це демонстрація форми; бронювання не створено й повідомлення не надіслано.</p>
-        <button class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 disabled:cursor-not-allowed motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed focus-visible:outline-brand disabled:bg-sand disabled:text-muted" id="new-application" type="button">
+        <button class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 disabled:cursor-not-allowed motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed focus-visible:outline-brand disabled:bg-sand disabled:text-muted dark:text-paper" id="new-application" type="button">
           Створити нову заявку
           <svg class="size-4 shrink-0" aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
             <path d="M4 12h15m-6-6 6 6-6 6"></path>
@@ -914,6 +927,9 @@
                 </li>
                 <li>
                   <a href="services.html" class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Послуги й тарифи</a>
+                </li>
+                <li>
+                  <a href="nearby.html" class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Лапки поруч</a>
                 </li>
                 <li>
                   <a href="gallery.html" class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Галерея</a>
@@ -967,5 +983,6 @@
     <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js" defer></script>
     <script src="assets/js/lab10.js" defer></script>
     <script src="assets/js/widget.js" defer></script>
+    <script src="assets/js/analytics.js" defer></script>
   </body>
 </html>

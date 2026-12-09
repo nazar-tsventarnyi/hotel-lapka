@@ -18,7 +18,7 @@
 
   const STATE_CLASSES = {
     normal: ["border-input", "hover:border-ink"],
-    error: ["border-red-500", "bg-red-50"],
+    error: ["border-red-500", "bg-red-50", "dark:bg-red-950/40"],
     success: ["border-green-600"],
     checkboxError: ["outline-2", "outline-offset-2", "outline-red-500"],
   };

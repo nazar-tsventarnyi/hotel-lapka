@@ -9,36 +9,57 @@
     />
     <title>Заявка — Готель Лапка</title>
     <link rel="canonical" href="https://hotel-lapka-rust.vercel.app/application.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:site_name" content="Готель Лапка">
+    <meta property="og:title" content="Заявка — Готель Лапка">
+    <meta property="og:description" content="Форма з контактами, інформацією про тварину й бажаними датами перебування.">
+    <meta property="og:url" content="https://hotel-lapka-rust.vercel.app/application.html">
+    <meta property="og:image" content="https://hotel-lapka-rust.vercel.app/assets/images/og-lapka.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Готель Лапка: золотистий ретривер і кіт відпочивають у лежанках у світлій кімнаті">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Заявка — Готель Лапка">
+    <meta name="twitter:description" content="Форма з контактами, інформацією про тварину й бажаними датами перебування.">
+    <meta name="twitter:image" content="https://hotel-lapka-rust.vercel.app/assets/images/og-lapka.jpg">
     <meta name="theme-color" content="#49664E">
     <link rel="icon" href="assets/icons/brand.webp" type="image/webp" />
     <link rel="stylesheet" href="assets/css/site.css">
+    <script src="assets/js/theme.js"></script>
   </head>
   <body class="flex min-h-dvh flex-col bg-paper font-sans text-ink">
     <a
       href="#main-content"
-      class="sr-only z-50 rounded-card bg-white px-4 py-2 text-brand focus-visible:not-sr-only focus-visible:fixed focus-visible:top-2 focus-visible:left-2"
+      class="sr-only z-50 rounded-card bg-white px-4 py-2 text-brand focus-visible:not-sr-only focus-visible:fixed focus-visible:top-2 focus-visible:left-2 dark:bg-surface"
       >Перейти до вмісту</a
     >
     <header class="sticky top-0 z-30 border-b border-line bg-paper">
-      <div class="mx-auto flex min-h-19 w-full max-w-shell items-center justify-between gap-5 px-5 sm:px-8 lg:min-h-23">
+      <div class="mx-auto flex min-h-19 w-full max-w-shell items-center justify-between gap-3 px-5 sm:gap-5 sm:px-8 lg:min-h-23">
         <a href="index.html" class="flex shrink-0 items-center gap-2.5 rounded-sm">
-          <img src="assets/icons/brand-112.webp" alt="" width="112" height="85" class="h-10 w-12 object-contain lg:h-12 lg:w-14">
+          <img src="assets/icons/brand-112.webp" alt="" width="112" height="85" class="h-10 w-12 object-contain lg:h-12 lg:w-14 dark:invert dark:hue-rotate-180">
           <span class="text-base leading-tight font-bold sm:text-lg">
             Готель Лапка
-            <small class="mt-1 block text-xs font-normal text-muted">Турбота, коли ви далеко</small>
+            <small class="mt-1 block text-xs font-normal text-muted max-[22.5rem]:hidden">Турбота, коли ви далеко</small>
           </span>
         </a>
         <nav id="site-menu" aria-label="Головна навігація" class="absolute inset-x-0 top-full hidden max-h-[calc(100dvh-4.75rem)] overflow-y-auto border-b border-line bg-paper px-5 py-3 shadow-card sm:px-8 lg:static lg:block lg:max-h-none lg:overflow-visible lg:border-0 lg:p-0 lg:shadow-none">
-          <ul class="flex flex-col lg:flex-row lg:items-center lg:gap-1 xl:gap-2"><li><a href="conditions.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Умови</a></li><li><a href="services.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Послуги</a></li><li><a href="calculator.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Калькулятор</a></li><li><a href="gallery.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Галерея</a></li><li><a href="reviews.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Відгуки</a></li><li><a href="contacts.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Контакти</a></li><li><a aria-current="page" href="application.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Заявка</a></li></ul></nav>
-        <div class="hidden shrink-0 xl:block">
-          <a href="calculator.html" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed focus-visible:outline-brand">
-            Розрахувати вартість </a>
+          <ul class="flex flex-col lg:flex-row lg:items-center lg:gap-1 xl:gap-2"><li><a href="conditions.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Умови</a></li><li><a href="services.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Послуги</a></li><li><a href="calculator.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Калькулятор</a></li><li><a href="nearby.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Поруч</a></li><li><a href="gallery.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Галерея</a></li><li><a href="reviews.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Відгуки</a></li><li><a href="contacts.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Контакти</a></li><li><a aria-current="page" href="application.html" class="flex min-h-11 items-center rounded-md px-2.5 py-2 text-sm leading-tight transition-colors hover:bg-sand/45 hover:text-brand aria-[current=page]:bg-moss aria-[current=page]:font-semibold aria-[current=page]:text-brand">Заявка</a></li></ul></nav>
+        <div class="flex shrink-0 items-center gap-2">
+          <div class="hidden shrink-0 xl:block">
+            <a href="calculator.html" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed focus-visible:outline-brand dark:text-paper">
+              Розрахувати вартість </a>
+          </div>
+          <button type="button" class="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-full border border-input text-ink transition-colors hover:bg-sand/60" aria-label="Темна тема" aria-pressed="false" title="Увімкнути темну тему" data-theme-toggle>
+            <svg class="size-5 dark:hidden" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path stroke-linecap="round" stroke-linejoin="round" d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"></path></svg>
+            <svg class="hidden size-5 dark:block" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="4"></circle><path stroke-linecap="round" d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+          </button>
+          <button type="button" class="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-full border border-input text-ink transition-colors hover:bg-sand/60 lg:hidden" aria-label="Відкрити меню" aria-expanded="false" aria-controls="site-menu" data-menu-toggle>
+            <svg class="size-5" aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
         </div>
-        <button type="button" class="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-full border border-input text-ink transition-colors hover:bg-sand/60 lg:hidden" aria-label="Відкрити меню" aria-expanded="false" aria-controls="site-menu" data-menu-toggle>
-          <svg class="size-5" aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
-            <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"></path>
-          </svg>
-        </button>
       </div>
     </header>
     <main id="main-content" tabindex="-1" class="flex-1">
@@ -88,7 +109,7 @@
               узгодження перебування.
             </p>
             <div
-              class="calculation-reference my-5 space-y-2 rounded-card border border-line bg-white p-5 shadow-card"
+              class="calculation-reference my-5 space-y-2 rounded-card border border-line bg-white p-5 shadow-card dark:bg-surface"
             >
               <span
                 class="text-[0.7rem] font-bold tracking-[0.11em] text-brand uppercase"
@@ -146,13 +167,13 @@
           <div id="application-content">
             <form
               id="application-form"
-              class="min-w-0 space-y-4 rounded-card border border-line bg-white p-5 shadow-card md:p-7"
+              class="min-w-0 space-y-4 rounded-card border border-line bg-white p-5 shadow-card md:p-7 dark:bg-surface"
               novalidate=""
             >
               <div class="min-w-0 text-sm font-semibold">
                 <label for="owner">Ваше ім’я *</label>
                 <input
-                  class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger"
+                  class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger dark:bg-surface"
                   id="owner"
                   name="owner"
                   autocomplete="given-name"
@@ -171,7 +192,7 @@
               <div class="min-w-0 text-sm font-semibold">
                 <label for="phone">Телефон *</label>
                 <input
-                  class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger"
+                  class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger dark:bg-surface"
                   id="phone"
                   name="phone"
                   autocomplete="tel"
@@ -199,7 +220,7 @@
                 <div class="min-w-0">
                   <label for="application-pet">Вид тварини *</label>
                   <select
-                    class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger"
+                    class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger dark:bg-surface"
                     id="application-pet"
                     name="pet"
                     required=""
@@ -218,7 +239,7 @@
                 <div class="min-w-0">
                   <label for="petname">Ім’я улюбленця *</label>
                   <input
-                    class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger"
+                    class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger dark:bg-surface"
                     id="petname"
                     name="petname"
                     required=""
@@ -240,7 +261,7 @@
                   <div>
                     <label for="arrival">Заїзд</label>
                     <input
-                      class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger"
+                      class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger dark:bg-surface"
                       id="arrival"
                       name="arrival"
                       type="date"
@@ -257,7 +278,7 @@
                   <div>
                     <label for="departure">Виїзд</label>
                     <input
-                      class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger"
+                      class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger dark:bg-surface"
                       id="departure"
                       name="departure"
                       type="date"
@@ -285,7 +306,7 @@
                   <span class="font-normal text-muted">· необов’язково</span>
                 </label>
                 <textarea
-                  class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger"
+                  class="mt-1 block min-h-11 w-full max-w-full min-w-0 rounded-field border border-input bg-white px-3 py-2 text-base text-ink aria-invalid:border-danger dark:bg-surface"
                   id="comment"
                   name="comment"
                   rows="3"
@@ -301,7 +322,7 @@
               ></div>
               <button
                 type="button"
-                class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 disabled:cursor-not-allowed motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed focus-visible:outline-brand disabled:bg-sand disabled:text-muted w-full aria-busy:cursor-wait"
+                class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 disabled:cursor-not-allowed motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed focus-visible:outline-brand disabled:bg-sand disabled:text-muted w-full aria-busy:cursor-wait dark:text-paper"
                 id="submit-application"
               >
                 Надіслати заявку
@@ -317,7 +338,7 @@
     </main>
     <template id="application-success">
       <div
-        class="space-y-3 rounded-card border border-line bg-white p-5 shadow-card md:p-7"
+        class="space-y-3 rounded-card border border-line bg-white p-5 shadow-card md:p-7 dark:bg-surface"
         role="status"
         tabindex="-1"
         id="success-panel"
@@ -333,7 +354,7 @@
           заявки.
         </p>
         <button
-          class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 disabled:cursor-not-allowed motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed focus-visible:outline-brand disabled:bg-sand disabled:text-muted"
+          class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border px-5 py-2.5 text-center text-sm leading-snug font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 disabled:cursor-not-allowed motion-reduce:transition-none border-transparent bg-brand text-white hover:bg-brand-hover active:bg-brand-pressed focus-visible:outline-brand disabled:bg-sand disabled:text-muted dark:text-paper"
           id="new-application"
           type="button"
         >
@@ -383,6 +404,9 @@
                   <a href="services.html" class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Послуги й тарифи</a>
                 </li>
                 <li>
+                  <a href="nearby.html" class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Лапки поруч</a>
+                </li>
+                <li>
                   <a href="gallery.html" class="inline-flex min-h-11 items-center gap-2 rounded-sm text-sand underline-offset-4 transition-colors hover:text-white hover:underline focus-visible:outline-paper">Галерея</a>
                 </li>
                 <li>
@@ -429,5 +453,6 @@
     </footer>
 
     <script src="assets/js/app.js" defer></script>
+    <script src="assets/js/analytics.js" defer></script>
   </body>
 </html>

@@ -1,0 +1,108 @@
+/*
+ * Самостійна робота: темна тема, сторінка «Лапки поруч», каталог партнерів.
+ * Збірка: npm run build:tw  →  assets/css/selfwork.css  →  node scripts/build-css.mjs
+ *
+ * Tailwind генерує лише ті класи, яких ще немає в style.css і lab*.css:
+ * перелік готує scripts/tw-candidates.mjs у файл tailwind/candidates.txt.
+ */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+@source "./candidates.txt";
+
+/* Клас .dark на <html> вмикає варіант dark: для всіх нащадків. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Roboto", Arial, sans-serif;
+  --font-display: "PT Serif", Georgia, serif;
+  --color-brand: #49664e;
+  --color-brand-hover: #3d5842;
+  --color-brand-pressed: #304735;
+  --color-ink: #3f352e;
+  --color-muted: #6b6057;
+  --color-paper: #fff8f0;
+  --color-sand: #e8d8c5;
+  --color-moss: #ecf1e9;
+  --color-line: #ded5ca;
+  --color-input: #85786c;
+  --color-danger: #9d3f32;
+  --color-surface: #ffffff;
+  --radius-card: 1.5rem;
+  --radius-field: 0.75rem;
+  --container-shell: 80rem;
+}
+
+/*
+ * Темна палітра. Дизайн-токени Tailwind — це CSS-змінні, тому достатньо
+ * перевизначити їх для html.dark: усі утиліти bg-paper, text-ink, border-line…
+ * на всіх сторінках автоматично беруть нові значення. Точкові відмінності
+ * (картки, кнопки, іконки, стани помилок) задано утилітами dark: у розмітці.
+ */
+html.dark {
+  color-scheme: dark;
+  --color-paper: #171411;
+  --color-surface: #221e1a;
+  --color-ink: #f2e9df;
+  --color-muted: #c4b6a8;
+  --color-sand: #3b332c;
+  --color-moss: #1e2620;
+  --color-line: #3a332d;
+  --color-input: #8f8275;
+  --color-brand: #8fbf98;
+  --color-brand-hover: #a7d0ae;
+  --color-brand-pressed: #bfdcc4;
+  --color-danger: #f0907f;
+}
+
+/*
+ * «Острівці» bg-ink (підвал, темні картки підсумку, відеоблок) вже темні
+ * у світлій темі. У темній темі вони стають ще глибшими й зберігають світлі
+ * значення токенів для свого тексту.
+ */
+html.dark .bg-ink {
+  --color-ink: #0d0b09;
+  --color-paper: #fff8f0;
+  --color-sand: #e8d8c5;
+  --color-muted: #cfc2b4;
+  --color-brand: #49664e;
+  --color-brand-hover: #3d5842;
+  --color-brand-pressed: #304735;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html.theme-ready body,
+  html.theme-ready header,
+  html.theme-ready footer {
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease;
+  }
+}
+
+/* Скелетон карток каталогу під час завантаження data.json. */
+@keyframes lapka-pulse {
+  50% {
+    opacity: 0.45;
+  }
+}
+.skeleton {
+  animation: lapka-pulse 1.4s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .skeleton {
+    animation: none;
+  }
+}
+
+/* Перехід від тексту до фото на першому екрані: у style.css кольори задано вручну,
+   тому для темної теми будуємо той самий градієнт від токена --color-paper. */
+html.dark .hero-wash {
+  background: linear-gradient(
+    90deg,
+    var(--color-paper) 0% 26%,
+    color-mix(in oklab, var(--color-paper) 92%, transparent) 38%,
+    color-mix(in oklab, var(--color-paper) 60%, transparent) 52%,
+    transparent 74%
+  );
+}
