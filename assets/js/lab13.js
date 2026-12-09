@@ -283,75 +283,9 @@
     });
   }
 
-  // ---------- інтерактивні картки ----------
-  // Беремо інформаційні картки (article/li/figure з .rounded-card), окрім форм, медіа та слайдів галереї.
-  function initCards() {
-    const fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-    const skip = "form, iframe, video, input, select, textarea, .swiper, [data-reviews-track]";
-    const cards = Array.from(document.querySelectorAll("main :is(article, li, figure, aside, div).rounded-card, main .review-card"))
-      .filter((c) => !c.matches("form, .swiper-slide *, .film-frame") && !c.querySelector(skip) && !c.querySelector(".rounded-card") && !c.closest(".swiper") && c.getBoundingClientRect().height < 700);
-    cards.forEach((card) => card.classList.add("card-fx"));
-
-    // поява сусідніх карток «каскадом»
-    const groups = new Map();
-    cards.forEach((card) => {
-      if (card.closest(".reveal") && !card.classList.contains("reveal")) return;
-      const parent = card.parentElement;
-      const i = groups.get(parent) || 0;
-      groups.set(parent, i + 1);
-      card.classList.add("reveal");
-      card.style.setProperty("--reveal-delay", `${Math.min(i, 5) * 0.09}s`);
-    });
-
-    if (reduceMotion) return;
-    document.addEventListener("pointermove", (event) => {
-      const card = event.target.closest?.(".card-fx");
-      if (!card || event.pointerType !== "mouse") return;
-      const r = card.getBoundingClientRect();
-      const x = (event.clientX - r.left) / r.width;
-      const y = (event.clientY - r.top) / r.height;
-      card.style.setProperty("--mx", `${(x * 100).toFixed(1)}%`);
-      card.style.setProperty("--my", `${(y * 100).toFixed(1)}%`);
-      if (fine) {
-        card.style.setProperty("--rx", `${((0.5 - y) * 6).toFixed(2)}deg`);
-        card.style.setProperty("--ry", `${((x - 0.5) * 7).toFixed(2)}deg`);
-      }
-    }, { passive: true });
-    document.addEventListener("pointerout", (event) => {
-      const card = event.target.closest?.(".card-fx");
-      if (!card || card.contains(event.relatedTarget)) return;
-      card.style.setProperty("--rx", "0deg");
-      card.style.setProperty("--ry", "0deg");
-    });
-    // дотик або клік: хвиля від точки натискання; на сенсорних екранах картка «підсвічується»
-    document.addEventListener("pointerdown", (event) => {
-      const card = event.target.closest?.(".card-fx");
-      if (!card) return;
-      const r = card.getBoundingClientRect();
-      let layer = card.querySelector(":scope > .card-fx-layer");
-      if (!layer) {
-        layer = el("span", "card-fx-layer");
-        layer.setAttribute("aria-hidden", "true");
-        card.append(layer);
-      }
-      const ripple = el("span", "card-ripple");
-      ripple.style.left = `${event.clientX - r.left}px`;
-      ripple.style.top = `${event.clientY - r.top}px`;
-      layer.append(ripple);
-      ripple.addEventListener("animationend", () => ripple.remove());
-      if (event.pointerType !== "mouse") {
-        card.style.setProperty("--mx", `${event.clientX - r.left}px`);
-        card.style.setProperty("--my", `${event.clientY - r.top}px`);
-        document.querySelectorAll(".card-fx.is-active").forEach((c) => c !== card && c.classList.remove("is-active"));
-        card.classList.toggle("is-active");
-      }
-    }, { passive: true });
-  }
-
   const start = () => {
     document.querySelectorAll("[data-reviews-carousel]").forEach(initCarousel);
     document.querySelectorAll("[data-review-form]").forEach(initForm);
-    initCards();
     initReveal();
     initFilm();
   };
