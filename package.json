@@ -1,0 +1,18 @@
+{
+  "name": "hotel-lapka",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Готель для котів і собак «Лапка» — навчальний MVP (самостійна робота з дисципліни «Технології веброзробки та дизайну»)",
+  "type": "module",
+  "scripts": {
+    "css:tw": "node scripts/tw-candidates.mjs && tailwindcss -i tailwind/selfwork.css -o assets/css/selfwork.css --optimize",
+    "css:bundle": "node scripts/build-css.mjs",
+    "css": "npm run css:tw && npm run css:bundle",
+    "check": "node scripts/build-css.mjs --check && node scripts/check-site.mjs",
+    "start": "python -m http.server 5500"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.1.17",
+    "tailwindcss": "4.1.17"
+  }
+}

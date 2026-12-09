@@ -2255,7 +2255,7 @@ picture {
   --color-sand: #2a2a2a;
   --color-moss: #0b0d0b;
   --color-line: #262626;
-  --color-input: #5f5f5f;
+  --color-input: #6b6b6b;
   --color-brand: #8fd19e;
   --color-brand-hover: #b2e3bc;
   --color-brand-pressed: #7cc18c;
@@ -2323,6 +2323,7 @@ picture {
 }
 .reviews-carousel { position: relative; }
 .reviews-track {
+  overflow-anchor: none;
   display: flex;
   gap: 20px;
   overflow-x: auto;
@@ -2529,9 +2530,258 @@ details.rounded-field:hover {
   box-shadow: 0 22px 46px #000000cc, 0 0 0 1px var(--color-brand), 0 0 28px #8fd19e33;
 }
 :root[data-theme="dark"] details.rounded-field:hover { background-color: #17201a; }
+/* темні картки підсумку (bg-ink) зберігають темний фон під hover, інакше світлий текст зливається з фоном */
+.rounded-card.bg-ink:hover { background-color: var(--color-ink); }
+:root[data-theme="dark"] .rounded-card.bg-ink:hover { background-color: #121a14; }
 /* форми, відео й карта не підстрибують, щоб не заважати вводу */
 .rounded-card:has(input, select, textarea, iframe, video):hover { transform: none; }
 .reveal.rounded-card { transition: opacity 0.7s ease, translate 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background-color 0.2s ease; }
 @media (prefers-reduced-motion: reduce) {
   .rounded-card, .review-card, details.rounded-field { transition: none; }
+}
+/*! tailwindcss v4.1.17 | MIT License | https://tailwindcss.com */
+@layer properties {
+  @supports (((-webkit-hyphens: none)) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color: rgb(from red r g b)))) {
+    *, :before, :after, ::backdrop {
+      --tw-outline-style: solid;
+    }
+  }
+}
+
+@layer theme {
+  :root, :host {
+    --color-black: #000;
+    --color-white: #fff;
+    --spacing: .25rem;
+    --text-3xl: 1.875rem;
+    --text-3xl--line-height: calc(2.25 / 1.875);
+    --font-display: "PT Serif", Georgia, serif;
+    --color-brand: #49664e;
+    --color-brand-hover: #3d5842;
+    --color-paper: #fff8f0;
+    --color-sand: #e8d8c5;
+    --color-danger: #9d3f32;
+  }
+}
+
+@layer base, components;
+
+@layer utilities {
+  .mt-auto {
+    margin-top: auto;
+  }
+
+  .mb-8 {
+    margin-bottom: calc(var(--spacing) * 8);
+  }
+
+  .h-28 {
+    height: calc(var(--spacing) * 28);
+  }
+
+  .h-52 {
+    height: calc(var(--spacing) * 52);
+  }
+
+  .max-w-40 {
+    max-width: calc(var(--spacing) * 40);
+  }
+
+  .grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .grid-cols-\[auto_1fr\] {
+    grid-template-columns: auto 1fr;
+  }
+
+  .gap-x-3 {
+    column-gap: calc(var(--spacing) * 3);
+  }
+
+  .bg-sand\/60 {
+    background-color: #e8d8c599;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .bg-sand\/60 {
+      background-color: color-mix(in oklab, var(--color-sand) 60%, transparent);
+    }
+  }
+
+  .p-4 {
+    padding: calc(var(--spacing) * 4);
+  }
+
+  .py-1\.5 {
+    padding-block: calc(var(--spacing) * 1.5);
+  }
+
+  .pt-2 {
+    padding-top: calc(var(--spacing) * 2);
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  @media (hover: hover) {
+    .hover\:bg-paper\/10:hover {
+      background-color: #fff8f01a;
+    }
+
+    @supports (color: color-mix(in lab, red, red)) {
+      .hover\:bg-paper\/10:hover {
+        background-color: color-mix(in oklab, var(--color-paper) 10%, transparent);
+      }
+    }
+
+    .hover\:bg-sand:hover {
+      background-color: var(--color-sand);
+    }
+  }
+
+  .has-focus-visible\:outline-2:has(:focus-visible) {
+    outline-style: var(--tw-outline-style);
+    outline-width: 2px;
+  }
+
+  .has-focus-visible\:outline-offset-2:has(:focus-visible) {
+    outline-offset: 2px;
+  }
+
+  .has-focus-visible\:outline-brand:has(:focus-visible) {
+    outline-color: var(--color-brand);
+  }
+
+  @media not all and (min-width: 22.5rem) {
+    .max-\[22\.5rem\]\:hidden {
+      display: none;
+    }
+  }
+
+  @media (min-width: 40rem) {
+    .sm\:col-span-2 {
+      grid-column: span 2 / span 2;
+    }
+
+    .sm\:gap-5 {
+      gap: calc(var(--spacing) * 5);
+    }
+
+    .sm\:text-3xl {
+      font-size: var(--text-3xl);
+      line-height: var(--tw-leading, var(--text-3xl--line-height));
+    }
+  }
+
+  @media (min-width: 48rem) {
+    .md\:p-5 {
+      padding: calc(var(--spacing) * 5);
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .lg\:col-span-1 {
+      grid-column: span 1 / span 1;
+    }
+
+    .lg\:col-span-5 {
+      grid-column: span 5 / span 5;
+    }
+
+    .lg\:grid-cols-\[0\.95fr_1\.05fr\] {
+      grid-template-columns: .95fr 1.05fr;
+    }
+
+    .lg\:grid-cols-\[1\.6fr_1fr_1fr_1fr_1fr\] {
+      grid-template-columns: 1.6fr 1fr 1fr 1fr 1fr;
+    }
+
+    .lg\:gap-1 {
+      gap: calc(var(--spacing) * 1);
+    }
+  }
+
+  @media (min-width: 80rem) {
+    .xl\:gap-2 {
+      gap: calc(var(--spacing) * 2);
+    }
+  }
+
+  .dark\:bg-brand:where([data-theme="dark"], [data-theme="dark"] *) {
+    background-color: var(--color-brand);
+  }
+
+  .dark\:bg-brand\/15:where([data-theme="dark"], [data-theme="dark"] *) {
+    background-color: #49664e26;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .dark\:bg-brand\/15:where([data-theme="dark"], [data-theme="dark"] *) {
+      background-color: color-mix(in oklab, var(--color-brand) 15%, transparent);
+    }
+  }
+
+  .dark\:bg-danger\/10:where([data-theme="dark"], [data-theme="dark"] *) {
+    background-color: #9d3f321a;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .dark\:bg-danger\/10:where([data-theme="dark"], [data-theme="dark"] *) {
+      background-color: color-mix(in oklab, var(--color-danger) 10%, transparent);
+    }
+  }
+
+  .dark\:bg-white\/10:where([data-theme="dark"], [data-theme="dark"] *) {
+    background-color: #ffffff1a;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .dark\:bg-white\/10:where([data-theme="dark"], [data-theme="dark"] *) {
+      background-color: color-mix(in oklab, var(--color-white) 10%, transparent);
+    }
+  }
+
+  .dark\:bg-white\/15:where([data-theme="dark"], [data-theme="dark"] *) {
+    background-color: #ffffff26;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .dark\:bg-white\/15:where([data-theme="dark"], [data-theme="dark"] *) {
+      background-color: color-mix(in oklab, var(--color-white) 15%, transparent);
+    }
+  }
+
+  .dark\:text-black:where([data-theme="dark"], [data-theme="dark"] *) {
+    color: var(--color-black);
+  }
+
+  @media (hover: hover) {
+    .dark\:hover\:bg-brand-hover:where([data-theme="dark"], [data-theme="dark"] *):hover {
+      background-color: var(--color-brand-hover);
+    }
+  }
+}
+
+@keyframes lapka-pulse {
+  50% {
+    opacity: .45;
+  }
+}
+
+.skeleton {
+  animation: 1.4s ease-in-out infinite lapka-pulse;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton {
+    animation: none;
+  }
+}
+
+@property --tw-outline-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
 }

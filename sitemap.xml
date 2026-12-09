@@ -55,4 +55,9 @@
     <lastmod>2026-12-09</lastmod>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://hotel-lapka-rust.vercel.app/nearby.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
 </urlset>
